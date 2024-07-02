@@ -12,5 +12,5 @@ You must create **AND** execute a migration for **EVERY** change in entities.
 
 - `docker compose up`
 - connect to backend docker with `docker exec -it <name-of-your-backend-container> /bin/sh`
-- `cd ./backend`
+- `cd /app`
 - `npm run typeorm migration:run -- -d ./src/config/dataSource.ts` 
