@@ -1,5 +1,5 @@
 # How to release on dockerHub
-
+- cd ./frontend
     - Sign in with your Docker account
     - Create an image repository on Docker Hub
     - Build the container image with : docker build --build-arg="YOUR_BACKEND_URL" -t tetraslibre/mmu-frontend .
