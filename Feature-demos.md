@@ -22,3 +22,7 @@ https://github.com/user-attachments/assets/b4f06c35-ed7b-4fcf-85f6-d385bc747a3f
 ## Create projects and edit them in Mirador
 
  
+
+https://github.com/user-attachments/assets/d7233a22-a413-4895-9145-e70f3f9d338f
+
+
