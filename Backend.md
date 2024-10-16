@@ -12,6 +12,8 @@ This module imported module A & B & Link but this have for side effect to incree
 ## Snippet of code showing the problem : 
 Here you can see that we import ProjectModule and UserGroupModule into LinkProjectUserGroupModule 
 ![image](https://github.com/user-attachments/assets/d25164e1-826b-4a42-8fe7-cae288d7e077)
+
+
 It result into this error : 
 ![image](https://github.com/user-attachments/assets/6c868d22-7fbe-40a5-a24e-ef1be51ebf2f)
 
