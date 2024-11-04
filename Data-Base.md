@@ -18,5 +18,6 @@ You must create **AND** execute a migration for **EVERY** change in entities.
 # Troubleshooting 
 
 ## Recreate Db in production 
+Execute this comands into the backend docker :
 - `npm run typeorm:generate-migration --name=db-init`
 - `npm run typeorm migration:run -- -d ./src/config/dataSource.ts` 
