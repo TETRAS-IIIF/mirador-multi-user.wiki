@@ -49,4 +49,42 @@ For each endpoint, you’ll see:
 The response should display an `access_token`
 ![image](https://github.com/user-attachments/assets/8e6265af-2e76-48aa-9b38-46a3a99a8255)
 
-###
+- Add the token into the [Authorize] section at the top right of the documentation 
+
+![image](https://github.com/user-attachments/assets/bc5dd20d-8496-405c-9c9d-f8596d2f89ab)
+
+### Get your informations 
+
+- Go to the [GET] `/auth/profile`
+- extend it with the left arrow
+- click `Try it out`
+- Click `Execute`
+
+### Use the Api
+Create a project :
+- Go to the [POST] `/link-group-project/project`
+- extend it with the left arrow
+- click `Try it out`
+- Change the `id` to the id displayed by the `auth/profile response`
+- Click `Execute`
+
+1st_place_medal: you have created your own project ! 
+
+Find another user information : 
+
+- Go to the [GET] `/link-user-group/looking-for-user/{partialString}`
+- extend it with the left arrow
+- click `Try it out`
+- Change the `partialString` to the user's name that you're looking for
+- Click `Execute`
+
+Share The project previously created to the user previously found : 
+
+- Go to the [POST] `/link-group-project/project/add`
+- extend it with the left arrow
+- click `Try it out`
+- Change the `projectId` to the project previously created
+- Change the `groupId` to the user's userGroup Id that you previously retrieve from the looking for user request
+- Click `Execute`
+
+:partying_face: Well done ! 
