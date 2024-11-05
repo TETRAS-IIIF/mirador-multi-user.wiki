@@ -97,3 +97,11 @@ If an error occurs, the response will include a status code and error message:
 - 404: Not Found – double-check the endpoint and resource IDs.
 - 500: Contact support immediately
 
+# How the routes are structured 
+
+Most of the routes are named with this logic : 
+
+if you want to use/impact entity A or B it's mostly on the road link-A-B/ActionYouWantToPerform
+
+Each user on the platform have there own userGroup, and this userGroup is used to link the user to other entities. So If you want to share a media to another user you need his userGroupId
+
