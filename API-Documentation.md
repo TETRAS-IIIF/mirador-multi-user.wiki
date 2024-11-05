@@ -1,6 +1,6 @@
 # Access to the Api Documentation
 
-By default you can access API documentation with
+By default you can access API documentation at `https://arvest-backend.tetras-libre.fr/api` with :
 - `login : toto`
 - `password : changeme`
 
