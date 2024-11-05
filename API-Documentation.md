@@ -95,5 +95,5 @@ If an error occurs, the response will include a status code and error message:
 - 400: Bad Request – check parameters or data structure.
 - 401: Unauthorized – make sure you’re logged in or include the correct token.
 - 404: Not Found – double-check the endpoint and resource IDs.
-- 500: Contact support immediatly
+- 500: Contact support immediately
 
