@@ -68,7 +68,7 @@ Create a project :
 - Change the `id` to the id displayed by the `auth/profile response`
 - Click `Execute`
 
-1st_place_medal: you have created your own project ! 
+:1st_place_medal:  you have created your own project ! 
 
 Find another user information : 
 
