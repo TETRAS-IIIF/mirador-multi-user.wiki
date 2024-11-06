@@ -89,7 +89,7 @@ Share The project previously created to the user previously found :
 
 :partying_face: Well done ! 
 
-Use curl to make a request : \
+Use curl to make a request : 
 
 `curl -X GET "https://api-url.com/`\
 `-H "Authorization: Bearer your_token_here" `\
