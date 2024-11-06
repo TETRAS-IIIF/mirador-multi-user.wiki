@@ -14,8 +14,7 @@ Open your web browser and go to the URL for the Swagger documentation: `https://
 
 ### Login :
 
-- Username: toto
-- Password: changeme
+Ask to the administrators for access
 
 ## Step 2: Understand the Endpoints
 ### Browse the Available Endpoints:
