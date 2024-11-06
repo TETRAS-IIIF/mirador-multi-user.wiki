@@ -93,7 +93,7 @@ Use curl to make a request : \
 
 `curl -X GET "https://api-url.com/`\
 `-H "Authorization: Bearer your_token_here" `\
-`-H "accept: application/json"
+`-H "accept: application/json"`
 
 
 # Handle Errors
