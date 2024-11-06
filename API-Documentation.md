@@ -89,10 +89,12 @@ Share The project previously created to the user previously found :
 
 :partying_face: Well done ! 
 
-Use curl to make a request : 
-`curl -X GET "https://api-url.com/`/
-`-H "Authorization: Bearer your_token_here" `/
-`-H "accept: application/json"`/
+Use curl to make a request : \
+
+`curl -X GET "https://api-url.com/`\
+`-H "Authorization: Bearer your_token_here" `\
+`-H "accept: application/json"
+
 
 # Handle Errors
 If an error occurs, the response will include a status code and error message:
