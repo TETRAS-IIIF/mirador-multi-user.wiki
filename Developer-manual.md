@@ -39,3 +39,28 @@ It result into this error :
 ### Scheme
 
 ![image](https://github.com/user-attachments/assets/5def3850-a017-498e-a5e1-722ceea88b18)
+
+## Database migrations
+
+
+### Create a migration
+
+- run the app with `docker compose up`
+- connect to backend docker with `docker exec -it <name-of-your-backend-container> /bin/sh`
+- run `npm run typeorm:generate-migration --name=<name-of-the-migration>`
+
+### Execute migrations 
+
+- `docker compose up`
+- connect to backend docker with `docker exec -it <name-of-your-backend-container> /bin/sh`
+- `cd /app`
+- `npm run typeorm migration:run -- -d ./src/config/dataSource.ts` 
+
+## Recreate Db in development (do NOT do this in PRODUCTION)
+
+[TODO] Commpléter
+
+Execute this comands into the backend docker :
+- `npm run typeorm:generate-migration --name=db-init`
+- `npm run typeorm migration:run -- -d ./src/config/dataSource.ts` 
+
