@@ -20,7 +20,7 @@ Projet inspiré de Bulletproof-react
 ## Avoiding circular dependencies with nestJS and linkTable
 
 We have implement linkTable with one to many relation with over entities, this allow us to define rights for the entity A on entity B
-But this introduce circular dependencie problem. 
+But this introduce circular dependency problem. 
 I manage a structure to handle this.But it allow us to import module A and B into the link module but not the linkModule into module A or B. 
 Module A and Module B take care of there own logic and Link Module handle the logic that concern A AND B modules.
 
@@ -36,3 +36,6 @@ Here you can see that we import ProjectModule and UserGroupModule into LinkProje
 It result into this error : 
 ![image](https://github.com/user-attachments/assets/6c868d22-7fbe-40a5-a24e-ef1be51ebf2f)
 
+### Scheme
+
+![image](https://github.com/user-attachments/assets/5def3850-a017-498e-a5e1-722ceea88b18)
