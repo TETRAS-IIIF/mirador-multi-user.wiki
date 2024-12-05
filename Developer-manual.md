@@ -67,8 +67,9 @@ Execute this comands into the backend docker :
 ## Promote a use to administrator of the platform 
 You can't promote a user to admin using the API so you MUST need to directly connect to the db and run this SQL request : 
 ```
-`UPDATE multiUsers.`user``
-`SET `_isAdmin` = 1`
-`WHERE id = 29;`
+UPDATE multiUsers.`user`
+SET `_isAdmin` = 1
+WHERE id = <Replace this by the user you want to promote id';
+
 ```
 
