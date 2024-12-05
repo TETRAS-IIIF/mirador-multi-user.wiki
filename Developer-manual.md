@@ -64,3 +64,10 @@ Execute this comands into the backend docker :
 - `npm run typeorm:generate-migration --name=db-init`
 - `npm run typeorm migration:run -- -d ./src/config/dataSource.ts` 
 
+## Promote a use to administrator of the platform 
+You can't promote a user to admin using the API so you MUST need to directly connect to the db and run this SQL request : 
+`UPDATE multiUsers.`user``
+`SET `_isAdmin` = 1`
+`WHERE id = 29;`
+
+
