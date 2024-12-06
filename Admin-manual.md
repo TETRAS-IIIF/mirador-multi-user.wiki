@@ -14,7 +14,14 @@ mariadb -uroot -p
 ```
 3 - Promote user : 
 ```
+UPDATE multiUsers.`user` SET `_isAdmin` = 1 WHERE id = <USER ID>
 ```
+
+If you want to revock the Admin status execute stape 1 and 2 ans then : 
+```
+UPDATE multiUsers.`user` SET `_isAdmin` = 0 WHERE id = <USER ID>
+```
+
 # Impersonate user
 
 # Access database
