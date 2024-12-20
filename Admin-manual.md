@@ -183,11 +183,18 @@ To impersonate user you must be an admin, follow the steps from _Promote user to
 
 ![image](https://github.com/user-attachments/assets/74e40dc8-8315-40b6-8bc9-3a4854acf7e7)
 
-3 - Find a user to impersonate 
+3 - Find a user to impersonate ( you can use the filter field at the top )
 ![image](https://github.com/user-attachments/assets/cc5391ff-edd0-4baf-93ec-080b130bfce0)
 
 click on the "IMPERSONATE" button
 
 # Access database
 
+To access db you must config `.env` `COMPOSE_FILE `variable to add `port.yml`
+`COMPOSE_FILE=docker-compose.yml:prod.yml:traefik.yml`
+
+then you can configure any GUI like dbeaver to access it
+
 # Logs
+
+you'll find logs into `mirador-multi-user/backend/dist/src/utils/logs/app.log`
