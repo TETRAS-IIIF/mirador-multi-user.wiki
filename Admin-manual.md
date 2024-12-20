@@ -205,5 +205,5 @@ you can configure logs level into .env file :
 LOG_LEVEL=0
 ```
 
-You can also access logs of any service ( frontend - db - backend - caddy )by using the command `docker-compose logs <name-of-your-service>` into `./mirador-multi-user`
+You can also access logs of any service ( frontend - db - backend - caddy ) by using the command `docker-compose logs <name-of-your-service>` into `./mirador-multi-user`
 
