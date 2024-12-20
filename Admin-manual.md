@@ -1,4 +1,124 @@
 # Docker stack overview
+## Introduction
+This Docker stack setup includes a multi-service environment using docker-compose to orchestrate containers for development and production. The stack is designed to handle different environments with ease by utilizing multiple configuration files and environment variables.
+Services in docker-compose File
+
+## The stack
+1. Database (MariaDB)
+Image: mariadb:latest
+Handles data persistence for the application.
+
+2. Frontend (Node.js 20 Alpine)
+Image: node:20-alpine
+A lightweight Node.js environment for serving the frontend application.
+
+3. Backend (Node.js 20 Alpine)# 
+Image: node:20-alpine
+Lightweight environment for running the backend logic.
+
+4. Caddy
+Image: caddy
+Serves as a lightweight web server to expose files and applications.
+
+Environment Configuration (.env)
+
+## environment configuration
+
+A `.env` file is used to manage environment variables, including the COMPOSE_FILE variable, to define the stack configuration dynamically.
+```
+# On non aquila (Traefik) environment
+#COMPOSE_FILE=docker-compose.yml:prod.yml:port.yml
+# On aquila (Traefik) environment
+COMPOSE_FILE=docker-compose.yml:prod.yml:traefik.yml
+```
+### Supporting Files
+* `port.yml` : Exposes container ports to the host system.
+
+``` 
+version: "3.8"
+services:
+
+  db:
+    ports:
+      - "${DB_EXPOSE_PORT}:3306"
+
+  backend:
+    ports:
+      - "${BACKEND_PORT}:3000"
+      - "9229:9229"
+
+  frontend:
+    ports:
+      - "${PORT}:4000"
+
+  caddy:
+    ports:
+      - "${CADDY_PORT}:80"
+```
+
+* `dev.yml` : Configures development volumes for live reloading and data persistence.
+```
+version: "3.8"
+services:
+
+    backend:
+      volumes:
+        - ./backend/.:/app
+        - ./backend/node_modules:/app/node_modules
+      command: npm run start:debug
+
+    frontend:
+      volumes:
+        - ./frontend/.:/app/
+        - ./frontend/node_modules:/app/node_modules
+```
+
+* `prod.yml` : Configures volumes for production, focusing on stability and performance.
+```
+version: "3.8"
+services:
+    frontend:
+      environment:
+        - ENV=PROD
+    backend:
+      volumes:
+        - ${HTTP_FOLDER}:/app/upload
+```
+
+* `traefik.yml` : Configures Traefik as a reverse proxy for the production environment.
+
+```
+services:
+  frontend:
+    networks:
+      - default
+      - traefik
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=traefik"
+      - "traefik.http.routers.${NAME}.rule=Host(`${HOST}`)"
+      - "traefik.http.routers.${NAME}.tls.certresolver=myresolver"
+      - "traefik.http.routers.${NAME}.entrypoints=web,websecure"
+      - "traefik.http.routers.${NAME}.middlewares=hardening@docker"
+
+  backend:
+    networks:
+      - default
+      - traefik
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=traefik"
+      - "traefik.http.routers.${BACKEND_NAME}.rule=Host(`${BACKEND_HOST}`)"
+      - "traefik.http.routers.${BACKEND_NAME}.tls.certresolver=myresolver"
+      - "traefik.http.routers.${BACKEND_NAME}.entrypoints=web,websecure"
+      - "traefik.http.routers.${BACKEND_NAME}.middlewares=hardening@docker"
+
+networks:
+  traefik:
+    external: true
+```
+
+This Docker stack is modular, efficient, and environment-aware. The use of multiple configuration files (port.yml, dev.yml, prod.yml, traefik.yml) allows for flexibility while the .env file ensures easy management of deployment settings. It facilitates a robust workflow for both local development and scalable production setups.
 
 # Deploy
 
