@@ -197,7 +197,7 @@ then you can configure any GUI like dbeaver to access it
 
 # Logs
 
-you'll find logs ( level depends on your .env config LOG_LEVEL) into `mirador-multi-user/backend/dist/src/utils/logs/app.log`
+you'll find backend logs ( level depends on your .env config LOG_LEVEL) into `mirador-multi-user/backend/dist/src/utils/logs/app.log`
 
 you can configure logs level into .env file :
 ```
@@ -205,5 +205,5 @@ you can configure logs level into .env file :
 LOG_LEVEL=0
 ```
 
-You can also access logs by using the command `docker-compose logs <name-of-your-service>` into `./mirador-multi-user`
+You can also access logs of any service ( frontend - db - backend - caddy )by using the command `docker-compose logs <name-of-your-service>` into `./mirador-multi-user`
 
