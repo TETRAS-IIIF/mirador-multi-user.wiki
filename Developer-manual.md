@@ -3,11 +3,13 @@
 ## Docker
 
 Docker is an open-source platform designed to develop, ship, and run applications in isolated environments called containers. Containers bundle an application with all its dependencies, ensuring consistency across various environments (development, testing, production, etc.).
+
 Documentation: https://docs.docker.com/
 
 ### Docker compose orchestration
  
 Docker Compose is a tool for defining and managing multi-container Docker applications. It uses a YAML file to configure application services, allowing developers to start all the required containers with a single command.
+
 Documentation: https://docs.docker.com/compose/
 
 
@@ -22,10 +24,12 @@ Documentation: https://react.dev/
 ## NestJS
 
 NestJS is a progressive, open-source Node.js framework for building scalable and maintainable server-side applications. It is built with TypeScript and heavily inspired by Angular's architecture, making it modular, extensible, and easy to organize.
+
 Documentation:https://docs.nestjs.com/
 
 ## MariaDB
 MariaDB is an open-source, high-performance relational database management system (RDBMS). It is a fork of MySQL, created to remain free and community-driven. Known for its speed, scalability, and security, MariaDB is widely used for web applications, enterprise software, and embedded systems.
+
 Documentation: https://hub.docker.com/_/mariadb
 
 # Setup development environment
