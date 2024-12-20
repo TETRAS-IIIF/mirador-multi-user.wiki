@@ -200,5 +200,7 @@ then you can configure any GUI like dbeaver to access it
 you'll find logs into `mirador-multi-user/backend/dist/src/utils/logs/app.log`
 
 you can configure logs level into .env file :
-`# 0 = ERROR, 1 = WARN, 2 = DEBUG, 3 = LOG, 4 = VERBOSE`
-`LOG_LEVEL=0`
+```
+# 0 = ERROR, 1 = WARN, 2 = DEBUG, 3 = LOG, 4 = VERBOSE
+LOG_LEVEL=0
+```
