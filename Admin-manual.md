@@ -175,6 +175,19 @@ UPDATE multiUsers.`user` SET `_isAdmin` = 0 WHERE id = <USER ID>
 
 # Impersonate user
 
+To impersonate user you must be an admin, follow the steps from _Promote user to admin_ section. 
+
+1 - Connect to you admin account on arvest login interface
+
+2 - click on Admin in your left panel 
+
+![image](https://github.com/user-attachments/assets/74e40dc8-8315-40b6-8bc9-3a4854acf7e7)
+
+3 - Find a user to impersonate 
+![image](https://github.com/user-attachments/assets/cc5391ff-edd0-4baf-93ec-080b130bfce0)
+
+click on the "IMPERSONATE" button
+
 # Access database
 
 # Logs
