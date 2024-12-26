@@ -1,3 +1,7 @@
+# Installation 
+
+MMU have two installation mode (Dev and Prod), see README https://github.com/SCENE-CE/mirador-multi-user.
+
 # Docker stack overview
 ## Introduction
 This Docker stack setup includes a multi-service environment using docker-compose to orchestrate containers for development and production. The stack is designed to handle different environments with ease by utilizing multiple configuration files and environment variables.
