@@ -34,9 +34,48 @@ Documentation: https://hub.docker.com/_/mariadb
 
 # Setup development environment
 
+## NVM
 
+You'll need node 20 to run MMU. You can use nvm (Node Version Management) to handle node versioning : https://github.com/nvm-sh/nvm
+
+## Hot reload
+
+You will have access to hot reload thanks to Docker's volume system set up there : https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-manual/_edit
 
 # Code folders overview
+
+## Backend 
+
+![image](https://github.com/user-attachments/assets/7bd64ceb-3cb0-4bd0-a9c4-ae892a269a4b)
+
+At the root of the folder, you will find the Dockerfile and the entrypoint.sh file, which contains the startup instructions for the backend container.
+
+You'll find the migrations folder, where all changes made to the entities and applied to the database will be stored. For more informations on this go to this section : https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-manual#recreate-db-in-development-do-not-do-this-in-production
+
+You will also find the upload folder where all the medias, manifests and mirador configuration will be stored in file system
+
+### Src 
+
+The src folder contains all the backend code. I will not cover the NestJS-related implementations here; if you want to learn more about that, please refer to the NestJS documentation.
+
+You will find the "basic" entities in the BaseEntities folder and the "link" entities in the linkEntities folder. To learn more about the implementation of "basic" and "link" entities, please refer to this section: https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-manual#recreate-db-in-development-do-not-do-this-in-production
+
+## Frontend 
+
+![image](https://github.com/user-attachments/assets/ec31582c-e088-4c04-9447-915b3dd82367)
+
+
+The purpose of this section is not to cover the implementations related to Vite or React; please refer to their documentation for more information.
+
+Here, as with the backend, you will find the Dockerfile and the entrypoint.sh file at the root of the project.
+
+You will also find the following folders:
+
+- _components_ : Contains all the reusable components of the project.
+- _features_ : Contains the code related to the various features of mirador-multi-users.
+- _routes_ : Includes two important files:
+- _protectedRoutes.tsx_ : Routes accessible once your user is authenticated.
+- _publicRoutes.tsx_ : Routes accessible publicly.
 
 # Guidelines 
 
