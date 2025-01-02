@@ -37,6 +37,10 @@ For each endpoint, you’ll see:
 - change `mail` - `name` - `password`
 - Click `Execute`
 
+### Valid mail adress
+
+- Confirm your email address by clicking the link sent to your inbox.
+
 ### Login 
 - Go to the [POST] `/auth/login`
 - extend it with the left arrow
