@@ -154,7 +154,8 @@ docker-compose exec backend npm run typeorm:generate-migration --name=db-init
 * Apply the migration to create the database schema:
 
 ```
-docker-compose exec backend npm run typeorm:generate-migration --name=db-init
+docker-compose exec npm run typeorm migration:run -- -d ./src/config/dataSource.ts
+
 ```
 
 # Promote user to admin
