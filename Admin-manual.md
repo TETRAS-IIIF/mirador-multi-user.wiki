@@ -158,6 +158,11 @@ docker-compose exec backend npm run typeorm migration:run -- -d ./src/config/dat
 
 ```
 
+## Check if your service are up : 
+
+- Backend should respond with : "Hello world !"
+- Frontend should respond with home page
+- Caddy should respond with a `502 : bad gateway` ( this is intended to avoid people to navigate into caddy's files)
 # Promote user to admin
 
 1 - Connect to mariadb container using 
