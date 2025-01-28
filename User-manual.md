@@ -1,4 +1,4 @@
-# Account and login
+# Account, login and user preferences
 
 # User groups
 
@@ -7,6 +7,8 @@
 # Manifests
 
 # Projects
+
+# Annotations
 
 # API
 
