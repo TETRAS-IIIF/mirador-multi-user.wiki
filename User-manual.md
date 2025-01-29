@@ -13,6 +13,9 @@ Once logged in you can edit your user preferences like illustrated in the follow
 
 # User groups
 
+You can create groups of users in order to ease the sharing of your content.
+
+
 
 
 # Medias
