@@ -1,3 +1,14 @@
+# 📂 Table of Contents
+
+[👤 Account, Login, and User Preferences](#account-login-and-user-preferences)  
+[👥 User Groups](#user-groups)  
+[🖼 Medias](#medias)  
+[📜 Manifests](#manifests)  
+[📁 Projects](#projects)  
+[📝 Annotations](#annotations)  
+[🔗 API](#api)  
+
+---
 # Account, login and user preferences
 
 To create an account, you need a valid email address. A confirmation mail is sent to validate your account before your first login.
