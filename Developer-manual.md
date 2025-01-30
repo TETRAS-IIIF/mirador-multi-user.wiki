@@ -32,9 +32,7 @@
 
 ---
 
-<!-- ## Technology Overview -->
-<h2 id="technology-overview">🛠 Technology Overview</h2>
-
+# Technology Overview
 
 ## Docker
 
