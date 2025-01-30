@@ -1,3 +1,30 @@
+# 📘 Admin Manual Table of Contents
+
+## 🚀 [Installation](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#installation)
+
+## 🐳 [Docker Stack Overview](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#docker-stack-overview)
+
+## 📖 [Introduction](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#introduction)
+
+## 🏗 [The Stack](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#the-stack)
+
+## ⚙️ [Environment Configuration](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#environment-configuration)
+
+## 📂 [Supporting Files](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#supporting-files)
+
+## 🚢 [Deploy](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#deploy)
+
+## ✅ [Check If Your Services Are Up](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#check-if-your-services-are-up)
+
+## 👑 [Promote User to Admin](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#promote-user-to-admin)
+
+## 🔄 [Impersonate User](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#impersonate-user)
+
+## 🗄 [Access Database](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#access-database)
+
+## 📜 [Logs](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#logs)
+
+
 # Installation 
 
 MMU have two installation mode (Dev and Prod), see README https://github.com/SCENE-CE/mirador-multi-user.
