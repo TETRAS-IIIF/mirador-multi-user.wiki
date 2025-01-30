@@ -74,7 +74,7 @@ You'll need node 20 to run MMU. You can use nvm (Node Version Management) to han
 
 ## Hot reload
 
-You will have access to hot reload thanks to Docker's volume system set up there : https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-manual/_edit
+You will have access to hot reload thanks to Docker's volume system set up
 
 # Code folders overview
 
