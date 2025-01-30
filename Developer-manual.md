@@ -1,34 +1,36 @@
 # 💻 Developer Manual Table of Contents
 
-## 🛠 [Technology Overview](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#technology-overview)
-- 🐳 [Docker](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#docker)
-  - ⚙️ [Docker Compose Orchestration](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#docker-compose-orchestration)
-- 🌐 [React](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#react)
-- 🚀 [NestJS](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#nestjs)
-- 🗄 [MariaDB](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#mariadb)
+[🛠 Technology Overview](#technology-overview)  
+- [🐳 Docker](#docker)  
+  - [⚙️ Docker Compose Orchestration](#docker-compose-orchestration)  
+- [🌐 React](#react)  
+- [🚀 NestJS](#nestjs)  
+- [🗄 MariaDB](#mariadb)  
 
-## 🏗 [Setup Development Environment](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#setup-development-environment)
-- 🟢 [NVM](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#nvm)
-- 🔄 [Hot Reload](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#hot-reload)
+[🏗 Setup Development Environment](#setup-development-environment)  
+- [🟢 NVM](#nvm)  
+- [🔄 Hot Reload](#hot-reload)  
 
-## 📂 [Code Folders Overview](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#code-folders-overview)
-- 📦 [Backend](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#backend)
-- 📁 [Src](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#src)
-- 💻 [Frontend](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#frontend)
+[📂 Code Folders Overview](#code-folders-overview)  
+- [📦 Backend](#backend)  
+- [📁 Src](#src)  
+- [💻 Frontend](#frontend)  
 
-## 📜 [Guidelines](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#guidelines)
-- 🔄 [Avoiding Circular Dependencies with NestJS and LinkTable](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#avoiding-circular-dependencies-with-nestjs-and-linktable)
+[📜 Guidelines](#guidelines)  
+- [🔄 Avoiding Circular Dependencies with NestJS and LinkTable](#avoiding-circular-dependencies-with-nestjs-and-linktable)  
 
-## 🕰 [Historic](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#historic)
-- 🔍 [Snippet of Code Showing the Problem](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#snippet-of-code-showing-the-problem)
-- 📊 [Scheme](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#scheme)
+[🕰 Historic](#historic)  
+- [🔍 Snippet of Code Showing the Problem](#snippet-of-code-showing-the-problem)  
+- [📊 Scheme](#scheme)  
 
-## 📦 [Database Migrations](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#database-migrations)
-- 📜 [Create a Migration](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#create-a-migration)
-- ▶️ [Execute Migrations](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#execute-migrations)
-- ⚠️ [Recreate DB in Development (Do NOT Do This in PRODUCTION)](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#recreate-db-in-development-do-not-do-this-in-production)
+[📦 Database Migrations](#database-migrations)  
+- [📜 Create a Migration](#create-a-migration)  
+- [▶️ Execute Migrations](#execute-migrations)  
+- [⚠️ Recreate DB in Development (Do NOT Do This in PRODUCTION)](#recreate-db-in-development-do-not-do-this-in-production)  
 
-## 👑 [Promote a User to Administrator of the Platform](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#promote-a-user-to-administrator-of-the-platform)
+[👑 Promote a User to Administrator of the Platform](#promote-a-user-to-administrator-of-the-platform)  
+
+---
 
 <!-- ## Technology Overview -->
 <h2 id="technology-overview">🛠 Technology Overview</h2>
