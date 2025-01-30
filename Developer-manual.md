@@ -30,7 +30,8 @@
 
 ## 👑 [Promote a User to Administrator of the Platform](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#promote-a-user-to-administrator-of-the-platform)
 
-# Technology Overview
+<!-- ## Technology Overview -->
+<h1 id="technology-overview">🛠 Technology Overview</h1>
 
 
 ## Docker
