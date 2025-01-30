@@ -1,29 +1,19 @@
 # 📘 Admin Manual Table of Contents
 
-## 🚀 [Installation](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#installation)
+[🚀 Installation](#installation)  
+[🐳 Docker Stack Overview](#docker-stack-overview)  
+[📖 Introduction](#introduction)  
+[🏗 The Stack](#the-stack)  
+[⚙️ Environment Configuration](#environment-configuration)  
+[📂 Supporting Files](#supporting-files)  
+[🚢 Deploy](#deploy)  
+[✅ Check If Your Services Are Up](#check-if-your-services-are-up)  
+[👑 Promote User to Admin](#promote-user-to-admin)  
+[🔄 Impersonate User](#impersonate-user)  
+[🗄 Access Database](#access-database)  
+[📜 Logs](#logs)  
 
-## 🐳 [Docker Stack Overview](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#docker-stack-overview)
-
-## 📖 [Introduction](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#introduction)
-
-## 🏗 [The Stack](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#the-stack)
-
-## ⚙️ [Environment Configuration](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#environment-configuration)
-
-## 📂 [Supporting Files](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#supporting-files)
-
-## 🚢 [Deploy](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#deploy)
-
-## ✅ [Check If Your Services Are Up](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#check-if-your-services-are-up)
-
-## 👑 [Promote User to Admin](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#promote-user-to-admin)
-
-## 🔄 [Impersonate User](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#impersonate-user)
-
-## 🗄 [Access Database](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#access-database)
-
-## 📜 [Logs](https://github.com/SCENE-CE/mirador-multi-user/wiki/Admin-manual#logs)
-
+---
 
 # Installation 
 
