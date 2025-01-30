@@ -19,18 +19,18 @@
 
 ---
 
-# Access to the Api Documentation
+# 🔗 Access to the Api Documentation
 
 By default you can access API documentation at `https://$BACKEND_HOST/api` with :
 
-# Step by Step tour
+# 🚶 Step by Step tour
 
-## Step 1: Access the API Documentation
-### Navigate to the API Documentation:
+## 🟢 Step 1: Access the API Documentation
+### 📍 Navigate to the API Documentation:
 Open your web browser and go to the URL for the Swagger documentation: `https://$BACKEND_HOST/api`.
 
-## Step 2: Understand the Endpoints
-### Browse the Available Endpoints:
+## 🟡 Step 2: Understand the Endpoints
+### 🔍 Browse the Available Endpoints:
 
 Swagger organizes endpoints by functionality, with each group representing different features or resources in your API (Auth, link-group-project, Tags etc...).
 
@@ -40,9 +40,9 @@ For each endpoint, you’ll see:
 - Parameters: Any data or identifiers required for the endpoint (such as IDs).
 - Response Examples: Expected responses, including data structure and status codes.
 
-## Step 3: Make a Test Request with Swagger UI
+## 🔵 Step 3: Make a Test Request with Swagger UI
 
-### Create an Account 
+### ✍️ Create an Account 
 
 - Go to the the [POST] `/link-user-group/user`
 - extend it with the left arrow
@@ -50,11 +50,11 @@ For each endpoint, you’ll see:
 - change `mail` - `name` - `password`
 - Click `Execute`
 
-### Valid mail adress
+### 📧 Valid mail adress
 
 - Confirm your email address by clicking the link sent to your inbox.
 
-### Login 
+### 🔐 Login 
 - Go to the [POST] `/auth/login`
 - extend it with the left arrow
 - click `Try it out`
@@ -69,14 +69,14 @@ The response should display an `access_token`
 
 ![image](https://github.com/user-attachments/assets/bc5dd20d-8496-405c-9c9d-f8596d2f89ab)
 
-### Get your informations 
+### ℹ️ Get your informations 
 
 - Go to the [GET] `/auth/profile`
 - extend it with the left arrow
 - click `Try it out`
 - Click `Execute`
 
-### Use the Api
+### 🔄 Use the Api
 Create a project :
 - Go to the [POST] `/link-group-project/project`
 - extend it with the left arrow
@@ -112,7 +112,7 @@ Use curl to make a request :
 `-H "accept: application/json"`
 
 
-# Handle Errors
+# ⚠️ Handle Errors
 If an error occurs, the response will include a status code and error message:
 
 - 400: Bad Request – check parameters or data structure.
@@ -120,13 +120,13 @@ If an error occurs, the response will include a status code and error message:
 - 404: Not Found – double-check the endpoint and resource IDs.
 - 500: Contact support immediately
 
-# How the routes are structured 
+# 🔗 How the routes are structured 
 
 Most of the routes are named with this logic : 
 
 if you want to use/impact `entity A` or `B` it's mostly on the road `link-A-B/ActionYouWantToPerform`
 
-# More information to understand the API
+# 📚 More information to understand the API
 
 Each user on the platform have there own `userGroup`, and this `userGroup` is used to link the `user` to other `entities`. So If you want to share a `media` to another user you need his `userGroupId`
 
