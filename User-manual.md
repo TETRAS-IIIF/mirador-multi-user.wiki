@@ -9,7 +9,7 @@
 [🔗 API](#api)  
 
 ---
-# Account, login and user preferences
+# 👤 Account, login and user preferences
 
 To create an account, you need a valid email address. A confirmation mail is sent to validate your account before your first login.
 
@@ -22,20 +22,20 @@ Once logged in you can edit your user preferences like illustrated in the follow
 
 ![image](https://github.com/user-attachments/assets/5f9b9c53-0417-4e12-a0fa-160b8b7bc492)
 
-# User groups
+# 👥 User groups
 
 You can create groups of users in order to ease the sharing of your content.
 
 
 
 
-# Medias
+# 🖼 Medias
 
-# Manifests
+# 📜 Manifests
 
-# Projects
+# 📁 Projects
 
-# Annotations
+# 📝 Annotations
 
-# API
+# 🔗 API
 
