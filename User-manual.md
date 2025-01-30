@@ -1,4 +1,4 @@
-# 📂 Table of Contents
+# 📗 User manual table of contents
 
 [👤 Account, Login, and User Preferences](#account-login-and-user-preferences)  
 [👥 User Groups](#user-groups)  
