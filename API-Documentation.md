@@ -22,7 +22,7 @@
 
 # Access to the Api Documentation
 
-By default you can access API documentation at `https://arvest-backend.tetras-libre.fr/api` with :
+By default you can access API documentation at `https://$BACKEND_HOST/api` with :
 - `login : api`
 - `password : silencerspewmagnetism`
 
@@ -32,7 +32,7 @@ You can change this in the `.env` file by setting you own credentials to `SWAGGE
 
 ## Step 1: Access the API Documentation
 ### Navigate to the API Documentation:
-Open your web browser and go to the URL for the Swagger documentation: `https://arvest-backend.tetras-libre.fr/api`.
+Open your web browser and go to the URL for the Swagger documentation: `https://$BACKEND_HOST/api`.
 
 ### Login :
 
@@ -116,7 +116,7 @@ Share The project previously created to the user previously found :
 
 Use curl to make a request : 
 
-`curl -X GET "https://api-url.com/`\
+`curl -X GET "https://$BACKEND_HOST/api`\
 `-H "Authorization: Bearer your_token_here" `\
 `-H "accept: application/json"`
 
