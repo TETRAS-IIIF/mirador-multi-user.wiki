@@ -4,7 +4,6 @@
 [🚶 Step by Step Tour](#step-by-step-tour)  
 - [🟢 Step 1: Access the API Documentation](#step-1-access-the-api-documentation)  
   - [📍 Navigate to the API Documentation](#navigate-to-the-api-documentation)  
-  - [🔑 Login](#login)  
 - [🟡 Step 2: Understand the Endpoints](#step-2-understand-the-endpoints)  
   - [🔍 Browse the Available Endpoints](#browse-the-available-endpoints)  
 - [🔵 Step 3: Make a Test Request with Swagger UI](#step-3-make-a-test-request-with-swagger-ui)  
@@ -23,20 +22,12 @@
 # Access to the Api Documentation
 
 By default you can access API documentation at `https://$BACKEND_HOST/api` with :
-- `login : api`
-- `password : silencerspewmagnetism`
-
-You can change this in the `.env` file by setting you own credentials to `SWAGGER_USER` and `SWAGGER_PASSWORD`
 
 # Step by Step tour
 
 ## Step 1: Access the API Documentation
 ### Navigate to the API Documentation:
 Open your web browser and go to the URL for the Swagger documentation: `https://$BACKEND_HOST/api`.
-
-### Login :
-
-Ask to the administrators for access
 
 ## Step 2: Understand the Endpoints
 ### Browse the Available Endpoints:
