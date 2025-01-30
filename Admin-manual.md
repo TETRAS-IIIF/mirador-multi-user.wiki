@@ -137,39 +137,7 @@ networks:
 This Docker stack is modular, efficient, and environment-aware. The use of multiple configuration files (port.yml, dev.yml, prod.yml, traefik.yml) allows for flexibility while the .env file ensures easy management of deployment settings. It facilitates a robust workflow for both local development and scalable production setups.
 
 # Deploy
-1 - Clone the repository 
-```
-git clone git@github.com:SCENE-CE/mirador-multi-user.git
-```
-
-2- Navigate to the project directory:
-```
-cd mirador-multi-user
-```
-
-3- Copy the production environment sample file and configure it:
-```
-cp .env.prod.sample .env
-```
-**Important** don't forget to set environment variables left empty into .env such as `JWT_SECRET` or `DB_PASSWORD`.
-
-4- Build and start the Docker containers:
-
-```
-docker-compose up --build
-```
-5- In another terminal, initialize the database by running the following commands:
-* Generate the initial database migration:
-```
-docker-compose exec backend npm run typeorm:generate-migration --name=db-init
-```
-* Apply the migration to create the database schema:
-
-```
-docker-compose exec backend npm run typeorm migration:run -- -d ./src/config/dataSource.ts
-
-```
-
+Find the documentation to deploy in readme.md there : https://github.com/SCENE-CE/mirador-multi-user?tab=readme-ov-file#mirador-multi-user
 ## Check if your service are up : 
 
 - Backend should respond with : "Hello world !"
