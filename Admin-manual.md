@@ -15,16 +15,16 @@
 
 ---
 
-# Installation 
+# 🚀 Installation 
 
 MMU have two installation mode (Dev and Prod), see README https://github.com/SCENE-CE/mirador-multi-user.
 
-# Docker stack overview
-## Introduction
+# 🐳 Docker stack overview
+## 📖 Introduction
 This Docker stack setup includes a multi-service environment using docker-compose to orchestrate containers for development and production. The stack is designed to handle different environments with ease by utilizing multiple configuration files and environment variables.
 Services in docker-compose File
 
-## The stack
+## 🏗 The stack
 1. Database (MariaDB)
 Image: mariadb:latest
 Handles data persistence for the application.
@@ -43,11 +43,11 @@ Serves as a lightweight web server to expose files and applications.
 
 Environment Configuration (.env)
 
-## environment configuration
+## ⚙️ Environment configuration
 
 A `.env` file is used to manage environment variables, including the COMPOSE_FILE variable, to define the stack configuration dynamically.
 
-### Supporting Files
+### 📂 Supporting Files
 * `port.yml` : Exposes container ports to the host system.
 
 ``` 
@@ -136,14 +136,14 @@ networks:
 
 This Docker stack is modular, efficient, and environment-aware. The use of multiple configuration files (port.yml, dev.yml, prod.yml, traefik.yml) allows for flexibility while the .env file ensures easy management of deployment settings. It facilitates a robust workflow for both local development and scalable production setups.
 
-# Deploy
+# 🚢 Deploy
 Find the documentation to deploy in readme.md there : https://github.com/SCENE-CE/mirador-multi-user?tab=readme-ov-file#mirador-multi-user
-## Check if your service are up : 
+## ✅ Check if your service are up : 
 
 - Backend should respond with : "Hello world !"
 - Frontend should respond with home page
 - Caddy should respond with a `502 : bad gateway` ( this is intended to avoid people to navigate into caddy's files)
-# Promote user to admin
+# 👑 Promote user to admin
 
 1 - Connect to mariadb container using 
 ```
@@ -163,7 +163,7 @@ If you want to revocke the Admin status execute stape 1 and 2 ans then :
 UPDATE multiUsers.`user` SET `_isAdmin` = 0 WHERE id = <USER ID>
 ```
 
-# Impersonate user
+# 🔄 Impersonate user
 
 To impersonate user you must be an admin, follow the steps from _Promote user to admin_ section. 
 
@@ -178,14 +178,14 @@ To impersonate user you must be an admin, follow the steps from _Promote user to
 
 click on the "IMPERSONATE" button
 
-# Access database
+# 🗄 Access database
 
 To access db you must config `.env` `COMPOSE_FILE `variable to add `port.yml`
 `COMPOSE_FILE=docker-compose.yml:prod.yml:traefik.yml`
 
 then you can configure any GUI like dbeaver to access it
 
-# Logs
+# 📜 Logs
 
 you'll find backend logs ( level depends on your .env config LOG_LEVEL) into `mirador-multi-user/backend/dist/src/utils/logs/app.log`
 
