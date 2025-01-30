@@ -9,6 +9,3 @@
 
 ## 🛠 Documentation
 - 📜 [API Documentation](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation)
-
-## 🎭 Feature Demos
-- 🎬 [Feature Demos](https://github.com/SCENE-CE/mirador-multi-user/wiki/Feature-demos)
