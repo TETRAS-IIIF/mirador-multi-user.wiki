@@ -1,15 +1,11 @@
 # 💻 Developer Manual Table of Contents
 
 ## 🛠 [Technology Overview](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#technology-overview)
-
-### 🐳 [Docker](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#docker)
-- ⚙️ [Docker Compose Orchestration](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#docker-compose-orchestration)
-
-### 🌐 [React](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#react)
-
-### 🚀 [NestJS](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#nestjs)
-
-### 🗄 [MariaDB](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#mariadb)
+- 🐳 [Docker](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#docker)
+  - ⚙️ [Docker Compose Orchestration](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#docker-compose-orchestration)
+- 🌐 [React](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#react)
+- 🚀 [NestJS](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#nestjs)
+- 🗄 [MariaDB](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#mariadb)
 
 ## 🏗 [Setup Development Environment](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#setup-development-environment)
 - 🟢 [NVM](https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-Manual#nvm)
