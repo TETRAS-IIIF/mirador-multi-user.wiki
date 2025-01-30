@@ -46,12 +46,7 @@ Environment Configuration (.env)
 ## environment configuration
 
 A `.env` file is used to manage environment variables, including the COMPOSE_FILE variable, to define the stack configuration dynamically.
-```
-# On non aquila (Traefik) environment
-#COMPOSE_FILE=docker-compose.yml:prod.yml:port.yml
-# On aquila (Traefik) environment
-COMPOSE_FILE=docker-compose.yml:prod.yml:traefik.yml
-```
+
 ### Supporting Files
 * `port.yml` : Exposes container ports to the host system.
 
