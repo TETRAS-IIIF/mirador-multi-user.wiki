@@ -1,29 +1,24 @@
 # 📜 API Documentation Table of Contents
 
-## 🔗 [Access to the API Documentation](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#access-to-the-api-documentation)
+[🔗 Access to the API Documentation](#access-to-the-api-documentation)  
+[🚶 Step by Step Tour](#step-by-step-tour)  
+- [🟢 Step 1: Access the API Documentation](#step-1-access-the-api-documentation)  
+  - [📍 Navigate to the API Documentation](#navigate-to-the-api-documentation)  
+  - [🔑 Login](#login)  
+- [🟡 Step 2: Understand the Endpoints](#step-2-understand-the-endpoints)  
+  - [🔍 Browse the Available Endpoints](#browse-the-available-endpoints)  
+- [🔵 Step 3: Make a Test Request with Swagger UI](#step-3-make-a-test-request-with-swagger-ui)  
+  - [✍️ Create an Account](#create-an-account)  
+  - [📧 Valid Mail Address](#valid-mail-address)  
+  - [🔐 Login](#login)  
+  - [ℹ️ Get Your Information](#get-your-information)  
+  - [🔄 Use the API](#use-the-api)  
 
-## 🚶 [Step by Step Tour](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#step-by-step-tour)
+[⚠️ Handle Errors](#handle-errors)  
+[🔗 How the Routes Are Structured](#how-the-routes-are-structured)  
+[📚 More Information to Understand the API](#more-information-to-understand-the-api)  
 
-### 🟢 [Step 1: Access the API Documentation](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#step-1-access-the-api-documentation)
-- 📍 [Navigate to the API Documentation](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#navigate-to-the-api-documentation)
-- 🔑 [Login](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#login)
-
-### 🟡 [Step 2: Understand the Endpoints](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#step-2-understand-the-endpoints)
-- 🔍 [Browse the Available Endpoints](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#browse-the-available-endpoints)
-
-### 🔵 [Step 3: Make a Test Request with Swagger UI](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#step-3-make-a-test-request-with-swagger-ui)
-- ✍️ [Create an Account](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#create-an-account)
-- 📧 [Valid Mail Address](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#valid-mail-address)
-- 🔐 [Login](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#login)
-- ℹ️ [Get Your Information](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#get-your-information)
-- 🔄 [Use the API](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#use-the-api)
-
-## ⚠️ [Handle Errors](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#handle-errors)
-
-## 🔗 [How the Routes Are Structured](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#how-the-routes-are-structured)
-
-## 📚 [More Information to Understand the API](https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation#more-information-to-understand-the-api)
-
+---
 
 # Access to the Api Documentation
 
