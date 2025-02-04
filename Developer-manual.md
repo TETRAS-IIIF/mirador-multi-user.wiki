@@ -138,9 +138,13 @@ It result into this error :
 
 ## 📦 Database update
 
+WIP
+
 - `docker exec -it <name-of-your-backend-container> /bin/sh`
-- `npm run typeorm:generate-migration`
+- `npm run typeorm:generate-migration` --name=<nameofmigration> # <nameofmigration>is like addNewFieldInUser
 - `npm run typeorm migration:run -- -d ./src/config/dataSource.ts` 
+
+See more : https://orkhan.gitbook.io/typeorm/docs/migrations#how-migrations-work
 
 ## [⚠️ Recreate Db in development (do NOT do this in PRODUCTION)
 
