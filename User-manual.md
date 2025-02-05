@@ -48,9 +48,32 @@ When editing or creating a group, you are prompted with a modal containing:
 ![image](https://github.com/user-attachments/assets/1c5ded6b-d8ab-486f-bd2c-b1698c2a196e)
  
 
-
-
 # 🖼 Medias
+
+The Media page allows you to manage media that where either added by you or shared with you. The following media types are supported:
+
+* Images, uploaded and stored on the platform   
+* Images, exposed on the internet and added as URL links
+* Videos, exposed on the internet (storing videos directly on the platform is not allowed) with either:
+    * A direct link to the video file
+    * A Peertube link
+    * A Youtube link (if setup by the platform admin)
+* Audio is not supported _per say_ but can be added in Peertube or Youtube and treated as video
+* Other document types like PDF should be added after V1
+
+The following is accessible in the Media page:
+
+1. Access the Media page in the left menu
+2. Tabs to filter media types
+3. Filter by title and sort
+4. Edit existing media
+5. Copy media URL
+6. Open media in an external tab
+7. Add new media (either link or upload)
+
+![image](https://github.com/user-attachments/assets/7596a33f-fb9d-49ac-a6f4-057d8c593dc4)
+
+
 
 # 📜 Manifests
 
