@@ -2,7 +2,7 @@
 
 [👤 Account, Login, and User Preferences](#account-login-and-user-preferences)  
 [👥 User Groups](#user-groups)  
-[🖼 Medias](#medias)  
+[🖼 Media](#media)  
 [📜 Manifests](#manifests)  
 [📁 Projects](#projects)  
 [📝 Annotations](#annotations)  
@@ -48,7 +48,7 @@ When editing or creating a group, you are prompted with a modal containing:
 ![image](https://github.com/user-attachments/assets/1c5ded6b-d8ab-486f-bd2c-b1698c2a196e)
  
 
-# 🖼 Medias
+# 🖼 Media
 
 The Media page allows you to manage media that where either added by you or shared with you. The following media types are supported:
 
