@@ -1,8 +1,8 @@
-# 💻 Developer Manual Table of Contents
+# 💻 Developer manual
 
 [🛠 Technology Overview](#technology-overview)  
 - [🐳 Docker](#docker)  
-  - [⚙️ Docker Compose Orchestration](#docker-compose-orchestration)  
+- [⚙️ Docker Compose Orchestration](#docker-compose-orchestration)  
 - [🌐 React](#react)  
 - [🚀 NestJS](#nestjs)  
 - [🗄 MariaDB](#mariadb)  
@@ -33,6 +33,12 @@
 ---
 
 # 🛠 Technology Overview
+
+## Simplified scheme
+![schemaSTAGE-multiutilisateur-v3.drawio.png](media/schemaSTAGE-multiutilisateur-v3.drawio.png)
+
+## Software layers 
+![004f0adc1432b1c9f69f949325c5be8b.png](./media/004f0adc1432b1c9f69f949325c5be8b.png)
 
 ## 🐳 Docker
 
@@ -79,12 +85,11 @@ You will have access to hot reload thanks to Docker's volume system set up
 # 📂 Code folders overview
 
 ## 📦 Backend 
-
-![image](https://github.com/user-attachments/assets/7bd64ceb-3cb0-4bd0-a9c4-ae892a269a4b)
+![38209d0e03b6b2735e738be4ffae2eb3.png](./media/38209d0e03b6b2735e738be4ffae2eb3.png)
 
 At the root of the folder, you will find the Dockerfile and the entrypoint.sh file, which contains the startup instructions for the backend container.
 
-You'll find the migrations folder, where all changes made to the entities and applied to the database will be stored. For more informations on this go to this section : https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-manual#recreate-db-in-development-do-not-do-this-in-production
+You'll find the migrations folder, where all changes made to the entities and applied to the database will be stored. For more informations on this go to this section : https://github.com/TETRAS-IIIF/mirador-multi-user/wiki/Developer-manual#recreate-db-in-development-do-not-do-this-in-production
 
 You will also find the upload folder where all the medias, manifests and mirador configuration will be stored in file system
 
@@ -92,12 +97,11 @@ You will also find the upload folder where all the medias, manifests and mirador
 
 The src folder contains all the backend code. I will not cover the NestJS-related implementations here; if you want to learn more about that, please refer to the NestJS documentation.
 
-You will find the "basic" entities in the BaseEntities folder and the "link" entities in the linkEntities folder. To learn more about the implementation of "basic" and "link" entities, please refer to this section: https://github.com/SCENE-CE/mirador-multi-user/wiki/Developer-manual#recreate-db-in-development-do-not-do-this-in-production
+You will find the "basic" entities in the BaseEntities folder and the "link" entities in the linkEntities folder. To learn more about the implementation of "basic" and "link" entities, please refer to this section: https://github.com/TETRAS-IIIF/mirador-multi-user/wiki/Developer-manual#recreate-db-in-development-do-not-do-this-in-production
 
 ## 💻 Frontend 
 
-![image](https://github.com/user-attachments/assets/ec31582c-e088-4c04-9447-915b3dd82367)
-
+![53c0c74aef24a6d012a4b9f52d156807.png](./media/53c0c74aef24a6d012a4b9f52d156807.png)
 
 The purpose of this section is not to cover the implementations related to Vite or React; please refer to their documentation for more information.
 
@@ -122,23 +126,24 @@ Module A and Module B take care of there own logic and Link Module handle the lo
 
 ### 🕰 Historic 
 We used to avoid this problem by creating a C module.
-This module imported module A & B & Link but this have for side effect to increese code base a lot, we decided to change this into this branch : https://github.com/SCENE-CE/mirador-multi-user/tree/backend-clear-useless-routes
+This module imported module A & B & Link but this have for side effect to increese code base a lot, we decided to change this into this branch : https://github.com/TETRAS-IIIF/mirador-multi-user/tree/backend-clear-useless-routes
 
 ### 🔍 Snippet of code showing the problem : 
 Here you can see that we import ProjectModule and UserGroupModule into LinkProjectUserGroupModule 
-![image](https://github.com/user-attachments/assets/d25164e1-826b-4a42-8fe7-cae288d7e077)
-
+![108135a33c64f050b817dca22ff2c8fe.png](./media/108135a33c64f050b817dca22ff2c8fe.png)
 
 It result into this error : 
-![image](https://github.com/user-attachments/assets/6c868d22-7fbe-40a5-a24e-ef1be51ebf2f)
-
+![ca97a3921438fe0c54958e8a57267d12.png](./media/ca97a3921438fe0c54958e8a57267d12.png)
 ### 📊 Scheme
 
-![image](https://github.com/user-attachments/assets/5def3850-a017-498e-a5e1-722ceea88b18)
+![a030bb899cdd76fa5c9776a39a65d909.png](./media/a030bb899cdd76fa5c9776a39a65d909.png)
+
+# Database backend
+
+## Database scheme
+![9d078471f1c4c35fdc989f21cf22612c.png](./media/9d078471f1c4c35fdc989f21cf22612c.png)
 
 ## 📦 Database update
-
-WIP
 
 - `docker exec -it <name-of-your-backend-container> /bin/sh`
 - `npm run typeorm:generate-migration` --name=<nameofmigration> # <nameofmigration>is like addNewFieldInUser
@@ -146,16 +151,16 @@ WIP
 
 See more : https://orkhan.gitbook.io/typeorm/docs/migrations#how-migrations-work
 
-## [⚠️ Recreate Db in development (do NOT do this in PRODUCTION)
-
-[TODO] Commpléter
+## ⚠️ Recreate DB in development (do NOT do this in PRODUCTION)
 
 Execute this comands into the backend docker :
 - `npm run typeorm:generate-migration --name=db-init`
 - `npm run typeorm migration:run -- -d ./src/config/dataSource.ts` 
 
-## 👑 Promote a use to administrator of the platform 
-You can't promote a user to admin using the API or the UI so you MUST need to directly connect to the db and run this SQL request : 
+## 👑 Promote a user to administrator of the platform 
+You can't promote a user to admin using the API or the UI.
+
+You need to directly connect to the db and run this SQL request : 
 ```
 UPDATE multiUsers.`user`
 SET `_isAdmin` = 1

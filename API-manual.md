@@ -1,4 +1,4 @@
-# 📜 API Documentation Table of Contents
+# 📜 API manual
 
 [🔗 Access to the API Documentation](#access-to-the-api-documentation)  
 [🚶 Step by Step Tour](#step-by-step-tour)  
@@ -63,11 +63,9 @@ For each endpoint, you’ll see:
 - Click `Execute`
 
 The response should display an `access_token`
-![image](https://github.com/user-attachments/assets/8e6265af-2e76-48aa-9b38-46a3a99a8255)
-
+![ddeea15a8a43dda99b573c83bd9a4b72.png](./media/ddeea15a8a43dda99b573c83bd9a4b72.png)
 - Add the token into the [Authorize] section at the top right of the documentation 
-
-![image](https://github.com/user-attachments/assets/bc5dd20d-8496-405c-9c9d-f8596d2f89ab)
+![cccc556a4375bca864757ba3fd9bf4d0.png](./media/cccc556a4375bca864757ba3fd9bf4d0.png)
 
 ### ℹ️ Get your informations 
 

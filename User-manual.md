@@ -1,4 +1,4 @@
-# 📗 User manual table of contents
+# 📗 User manual
 
 [👤 Account, Login, and User Preferences](#account-login-and-user-preferences)  
 [👥 User Groups](#user-groups)  
@@ -15,13 +15,12 @@ To create an account, you need a valid email address. A confirmation mail is sen
 
 Once logged in you can edit your user preferences like illustrated in the following screenshot. The preference page includes the following:
 
-* The token to use the API (see https://github.com/SCENE-CE/mirador-multi-user/wiki/API-Documentation)
+* The token to use the API (see https://github.com/TETRAS-IIIF/mirador-multi-user/wiki/API-manual)
 * Your preferred language (defaults to your browser language, except if specified otherwise)
 * Your user informations (name, email and password)
 * The button to delete your account
 
-![image](https://github.com/user-attachments/assets/5f9b9c53-0417-4e12-a0fa-160b8b7bc492)
-
+![d1a02fddca4d759cd638566a0a9acf11.png](./media/d1a02fddca4d759cd638566a0a9acf11.png)
 # 👥 User groups
 
 You can create groups of users in order to ease the sharing of your content. 
@@ -35,22 +34,21 @@ The following is accessible in the Group page:
 5. Sort the group list
 6. Filter the group list
 
-![image](https://github.com/user-attachments/assets/d22ea2a6-1601-408b-99b2-c774c4af080b)
+![0386ded6eb4449fbd8fc35e0cb4ba958.png](./media/0386ded6eb4449fbd8fc35e0cb4ba958.png)
 
 When editing or creating a group, you are prompted with a modal containing:
 
-1. A `General` tab for basic informations (title, description, etc.)
-2. A `Member` tab to manage members of the group where you can:
+1. A General tab for basic informations (title, description, etc.)
+2. A Member tab to manage members of the group where you can:
 3. Search and add users as members
 4. Setup member rights regarding the group
 5. Save modifications
 
-![image](https://github.com/user-attachments/assets/1c5ded6b-d8ab-486f-bd2c-b1698c2a196e)
- 
+![6edabab93b8823b66d0cd1c6c2c25792.png](./media/6edabab93b8823b66d0cd1c6c2c25792.png) 
 
 # 🖼 Media
 
-The Media page allows you to manage media that where either added by you or shared with you. The following media types are supported:
+The Media library allows you to manage media that you added or that are shared with you. The following media types are supported:
 
 * Images, uploaded and stored on the platform   
 * Images, exposed on the internet and added as URL links
@@ -59,27 +57,79 @@ The Media page allows you to manage media that where either added by you or shar
     * A Peertube link
     * A Youtube link (if setup by the platform admin)
 * Audio is not supported _per say_ but can be added in Peertube or Youtube and treated as video
-* Other document types like PDF should be added after V1
+* All other document types can be uploaded and are available in the OTHER tab.
 
-The following is accessible in the Media page:
+You can use your media library as follows:
 
-1. Access the Media page in the left menu
+1. Access the Media list in the left menu
 2. Tabs to filter media types
 3. Filter by title and sort
-4. Edit existing media
-5. Copy media URL
-6. Open media in an external tab
-7. Add new media (either link or upload)
+4. Edit an existing media
+5. Copy a media URL
+6. Open a media in an external tab
+7. Add a new media (either by link or upload)
 
-![image](https://github.com/user-attachments/assets/7596a33f-fb9d-49ac-a6f4-057d8c593dc4)
+![caeaeb84c0a73c84fa2f73ee08b74b53.png](./media/caeaeb84c0a73c84fa2f73ee08b74b53.png)
 
+A media tray is available on the right in every page where you need it. It allows to quicly access your media library and to copy media URLs to use them in manifests or annotations:
+
+![8605a7a722efdba359d0d8deec7fa753.png](./media/8605a7a722efdba359d0d8deec7fa753.png)
 
 
 # 📜 Manifests
+In the IIIF standard, resources can be gathered in composite documents called _manifests_. A manivest is composed of one or several _canvases_. A typical usecase is to recompose a manuscript from the scans of its pages. The "pages" in a manifest are called canvases. It is also possible to compose video contents in manifests.
+
+The Manifest library allows you to manage manifests that you added or that are shared with you. :
+
+You can use your Manifest library as follows:
+
+1. Access the Manifest page in the left menu
+2. Filter by title and sort
+3. Edit an existing Manifest
+4. Copy a Manifest URL
+5. Open a Manifest in an external Mirador instance
+6. Add a new Manifest (either paste a link, upload a file or create it in an online editor)
+
+![a34f4f5b090514f807f1d226748efca7.png](./media/a34f4f5b090514f807f1d226748efca7.png)
+
+A Manifest tray is available on the right in every page where you need it. It allows to quicly access your Manifest library and to copy Manifest URLs to use them in manifests (collections) or annotations:
+
+![edcd94f907d4ec19e4fe87c828d2eb1a.png](./media/edcd94f907d4ec19e4fe87c828d2eb1a.png)
 
 # 📁 Projects
 
+A Project allows users to present and anotate one or several manifests. Behind the scene, a Project is composed of:
+
+1. A Mirador workspace (a list of manifests and a set of arranged windows),
+2. A set of annotations on manifest canvases,
+3. A set of settings, like pedefined tags of note templates.
+
+The Project library allows you to manage manifests that you added or that are shared with you. :
+
+You can use your Project library as follows:
+
+1. Access the Project page in the left menu
+2. Filter by title and sort
+3. Configure an existing Project
+4. Open the Mirador workspace of a Project
+5. Create a new Project 
+
+![ba3af38915ca9053c21f0e9dad196e45.png](./media/ba3af38915ca9053c21f0e9dad196e45.png)
+
+Adding manifests to a project is done using the Mirador interface. After opening the Mirador workspace of a Project, click on "START HERE", and then "ADD RESOURCE"
+
+![248d83d2d131726d4a582c496fd7fd70.png](./media/248d83d2d131726d4a582c496fd7fd70.png)
+![5d0afe3e02515017411a580915e16a47.png](./media/5d0afe3e02515017411a580915e16a47.png)
+
+You can share a project with registered users and create publicly available snapshots of a project:
+
+![ceb4a80c1cf84f4af3d0acab5c853c8b.png](./media/ceb4a80c1cf84f4af3d0acab5c853c8b.png)
+
+
 # 📝 Annotations
 
-# 🔗 API
+You can annotate manifests inside a project. First open your project and a manifest in Mirador. Then, you can toggle the annotation pannel with the following steps:
 
+![db3acd3d84cae55d7578d0bd0a058ca6.png](./media/db3acd3d84cae55d7578d0bd0a058ca6.png)
+
+You see that different types of annotation are available. They are note the same for video and image contents. In particular, overlay annotations are not available for images. 
