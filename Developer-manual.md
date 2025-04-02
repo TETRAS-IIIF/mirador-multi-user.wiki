@@ -1,34 +1,34 @@
 # 💻 Developer manual
 
-[🛠 Technology Overview](#technology-overview)  
-- [🐳 Docker](#docker)  
-- [⚙️ Docker Compose Orchestration](#docker-compose-orchestration)  
-- [🌐 React](#react)  
-- [🚀 NestJS](#nestjs)  
-- [🗄 MariaDB](#mariadb)  
+[🛠 Technology Overview](#-technology-overview)  
+- [🐳 Docker](#-docker)  
+- [⚙️ Docker Compose Orchestration](#-docker-compose-orchestration)  
+- [🌐 React](#-react)  
+- [🚀 NestJS](#-nestjs)  
+- [🗄 MariaDB](#-mariadb)  
 
-[🏗 Setup Development Environment](#setup-development-environment)  
-- [🟢 NVM](#nvm)  
-- [🔄 Hot Reload](#hot-reload)  
+[🏗 Setup Development Environment](#-setup-development-environment)  
+- [🟢 NVM](#-nvm)  
+- [🔄 Hot Reload](#-hot-reload)  
 
-[📂 Code Folders Overview](#code-folders-overview)  
-- [📦 Backend](#backend)  
-- [📁 Src](#src)  
-- [💻 Frontend](#frontend)  
+[📂 Code Folders Overview](#-code-folders-overview)  
+- [📦 Backend](#-backend)  
+- [📁 Src](#-src)  
+- [💻 Frontend](#-frontend)  
 
-[📜 Guidelines](#guidelines)  
-- [🔄 Avoiding Circular Dependencies with NestJS and LinkTable](#avoiding-circular-dependencies-with-nestjs-and-linktable)  
+[📜 Guidelines](#-guidelines)  
+- [🔄 Avoiding Circular Dependencies with NestJS and LinkTable](#-avoiding-circular-dependencies-with-nestjs-and-linktable)  
 
-[🕰 Historic](#historic)  
-- [🔍 Snippet of Code Showing the Problem](#snippet-of-code-showing-the-problem)  
-- [📊 Scheme](#scheme)  
+[🕰 Historic](#-historic)  
+- [🔍 Snippet of Code Showing the Problem](#-snippet-of-code-showing-the-problem)  
+- [📊 Scheme](#-scheme)  
 
-[📦 Database Migrations](#database-migrations)  
-- [📜 Create a Migration](#create-a-migration)  
-- [▶️ Execute Migrations](#execute-migrations)  
-- [⚠️ Recreate DB in Development (Do NOT Do This in PRODUCTION)](#recreate-db-in-development-do-not-do-this-in-production)  
+[📦 Database Migrations](#-database-migrations)  
+- [📜 Create a Migration](#-create-a-migration)  
+- [▶️ Execute Migrations](#-execute-migrations)  
+- [⚠️ Recreate DB in Development (Do NOT Do This in PRODUCTION)](#-recreate-db-in-development-do-not-do-this-in-production)  
 
-[👑 Promote a User to Administrator of the Platform](#promote-a-user-to-administrator-of-the-platform)  
+[👑 Promote a User to Administrator of the Platform](#-promote-a-user-to-administrator-of-the-platform)  
 
 ---
 

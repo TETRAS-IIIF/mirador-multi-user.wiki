@@ -1,17 +1,17 @@
 # 📘 Admin manual
 
-[🚀 Installation](#installation)  
-[🐳 Docker Stack Overview](#docker-stack-overview)  
-[📖 Introduction](#introduction)  
-[🏗 The Stack](#the-stack)  
-[⚙️ Environment Configuration](#environment-configuration)  
-[📂 Supporting Files](#supporting-files)  
-[🚢 Deploy](#deploy)  
-[✅ Check If Your Services Are Up](#check-if-your-services-are-up)  
-[👑 Promote User to Admin](#promote-user-to-admin)  
-[🔄 Impersonate User](#impersonate-user)  
-[🗄 Access Database](#access-database)  
-[📜 Logs](#logs)  
+[🚀 Installation](#-installation)  
+[🐳 Docker Stack Overview](#-docker-stack-overview)  
+[📖 Introduction](#-introduction)  
+[🏗 The Stack](#-the-stack)  
+[⚙️ Environment Configuration](#-environment-configuration)  
+[📂 Supporting Files](#-supporting-files)  
+[🚢 Deploy](#-deploy)  
+[✅ Check If Your Services Are Up](#-check-if-your-services-are-up)  
+[👑 Promote User to Admin](#-promote-user-to-admin)  
+[🔄 Impersonate User](#-impersonate-user)  
+[🗄 Access Database](#-access-database)  
+[📜 Logs](#-logs)  
 
 ---
 

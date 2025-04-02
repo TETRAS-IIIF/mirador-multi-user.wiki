@@ -1,21 +1,21 @@
 # 📜 API manual
 
-[🔗 Access to the API Documentation](#access-to-the-api-documentation)  
-[🚶 Step by Step Tour](#step-by-step-tour)  
-- [🟢 Step 1: Access the API Documentation](#step-1-access-the-api-documentation)  
-  - [📍 Navigate to the API Documentation](#navigate-to-the-api-documentation)  
-- [🟡 Step 2: Understand the Endpoints](#step-2-understand-the-endpoints)  
-  - [🔍 Browse the Available Endpoints](#browse-the-available-endpoints)  
-- [🔵 Step 3: Make a Test Request with Swagger UI](#step-3-make-a-test-request-with-swagger-ui)  
-  - [✍️ Create an Account](#create-an-account)  
-  - [📧 Valid Mail Address](#valid-mail-address)  
-  - [🔐 Login](#login)  
-  - [ℹ️ Get Your Information](#get-your-information)  
-  - [🔄 Use the API](#use-the-api)  
+[🔗 Access to the API Documentation](#-access-to-the-api-documentation)  
+[🚶 Step by Step Tour](#-step-by-step-tour)  
+- [🟢 Step 1: Access the API Documentation](#-step-1-access-the-api-documentation)  
+  - [📍 Navigate to the API Documentation](#-navigate-to-the-api-documentation)  
+- [🟡 Step 2: Understand the Endpoints](#-step-2-understand-the-endpoints)  
+  - [🔍 Browse the Available Endpoints](#-browse-the-available-endpoints)  
+- [🔵 Step 3: Make a Test Request with Swagger UI](#-step-3-make-a-test-request-with-swagger-ui)  
+  - [✍️ Create an Account](#-create-an-account)  
+  - [📧 Valid Mail Address](#-valid-mail-address)  
+  - [🔐 Login](#-login)  
+  - [ℹ️ Get Your Information](#-get-your-information)  
+  - [🔄 Use the API](#-use-the-api)  
 
-[⚠️ Handle Errors](#handle-errors)  
-[🔗 How the Routes Are Structured](#how-the-routes-are-structured)  
-[📚 More Information to Understand the API](#more-information-to-understand-the-api)  
+[⚠️ Handle Errors](#-handle-errors)  
+[🔗 How the Routes Are Structured](#-how-the-routes-are-structured)  
+[📚 More Information to Understand the API](#-more-information-to-understand-the-api)  
 
 ---
 

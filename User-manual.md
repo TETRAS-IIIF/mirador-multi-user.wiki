@@ -1,12 +1,11 @@
 # 📗 User manual
 
-[👤 Account, Login, and User Preferences](#account-login-and-user-preferences)  
-[👥 User Groups](#user-groups)  
-[🖼 Media](#media)  
-[📜 Manifests](#manifests)  
-[📁 Projects](#projects)  
-[📝 Annotations](#annotations)  
-[🔗 API](#api)  
+[👤 Account, Login, and User Preferences](#-account-login-and-user-preferences)  
+[👥 User Groups](#-user-groups)  
+[🖼 Media](#-media)  
+[📜 Manifests](#-manifests)  
+[📁 Projects](#-projects)  
+[📝 Annotations](#-annotations)  
 
 ---
 # 👤 Account, login and user preferences
