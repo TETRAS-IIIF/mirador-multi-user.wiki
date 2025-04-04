@@ -156,14 +156,20 @@ docker-compose exec db /bin/bash
 ```
 mariadb -uroot -p
 ```
-3 - Promote user : 
+
+3 - See list of user and privileges :
 ```
-UPDATE multiUsers.`user` SET `_isAdmin` = 1 WHERE id = <USER ID>
+SELECT id,mail,_isAdmin FROM multiUsers.`user`;
+```
+
+4 - Promote user : 
+```
+UPDATE multiUsers.`user` SET `_isAdmin` = 1 WHERE id = <USER ID> ;
 ```
 
 If you want to revocke the Admin status execute stape 1 and 2 ans then : 
 ```
-UPDATE multiUsers.`user` SET `_isAdmin` = 0 WHERE id = <USER ID>
+UPDATE multiUsers.`user` SET `_isAdmin` = 0 WHERE id = <USER ID> ;
 ```
 
 # 🔄 Impersonate user
