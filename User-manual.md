@@ -20,6 +20,15 @@ Once logged in you can edit your user preferences illustrated in the following s
 * The button to delete your account
 
 ![d1a02fddca4d759cd638566a0a9acf11.png](./media/d1a02fddca4d759cd638566a0a9acf11.png)
+
+# :gear: Admin page
+
+A user promoted to admin (see [here](https://github.com/TETRAS-IIIF/mirador-multi-user/wiki/Admin-manual#-promote-user-to-admin) how to promote) has an _admin section_ at the bottom left of the screen. It gives informations on the platform and allows for various admin tasks detailed below.
+
+## Create users if the auto-registration is disabled
+ 
+
+
 # 👥 User groups
 
 You can create groups of users in order to ease the sharing of your content. 
