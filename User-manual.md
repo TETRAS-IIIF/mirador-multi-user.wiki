@@ -26,8 +26,19 @@ Once logged in you can edit your user preferences illustrated in the following s
 
 A user promoted to admin (see [here](https://github.com/TETRAS-IIIF/mirador-multi-user/wiki/Admin-manual#-promote-user-to-admin) how to promote) has an _admin section_ at the bottom left of the screen. It gives informations on the platform and allows for various admin tasks detailed below.
 
-## Create users if the auto-registration is disabled
+## Create users
  
+Follow the steps below:
+
+1. Click the `Admin` section at the bottom left of the screen
+2. Click CREATE USER at the bottom (might need to scroll down a bit)
+3. Fill in the form
+4. SUBMIT
+
+:bulb: You might tell your users to use the "FORGOT PASSWORD" link before login so they can setup their own password.
+
+![image](https://github.com/user-attachments/assets/2e8a06d8-ec85-455f-ae37-a3fb37d0cab4)
+
 
 
 # 👥 User groups
