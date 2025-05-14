@@ -107,6 +107,8 @@ A Manifest tray is available on the right in every page where you need it. It al
 
 # 📁 Projects
 
+## Generalities
+
 A Project allows users to present and annotate one or several manifests. Behind the scene, a Project is composed of:
 
 1. A Mirador workspace (a list of manifests and a set of arranged windows),
@@ -130,9 +132,19 @@ Adding manifests to a project is done using the Mirador interface. After opening
 ![248d83d2d131726d4a582c496fd7fd70.png](./media/248d83d2d131726d4a582c496fd7fd70.png)
 ![5d0afe3e02515017411a580915e16a47.png](./media/5d0afe3e02515017411a580915e16a47.png)
 
+## Sharing and snapshots
+
 You can share a project with registered users and create publicly available snapshots of a project:
 
 ![ceb4a80c1cf84f4af3d0acab5c853c8b.png](./media/ceb4a80c1cf84f4af3d0acab5c853c8b.png)
+
+## Configure a project for annotations (tags and note templates)
+
+It is possible to define tags that will be proposed to the user at annotation time, as well as note templates that user can chose from when adding a note to an annotation. A typical use case is to provide annotation guidelines.
+
+:bulb: If there exist a tag with the same name as a note template, the tag will be added automatically when a user chose this note template at annotation time.
+
+![image](https://github.com/user-attachments/assets/ec99403e-c283-4761-aeb8-65213a6c80c9)
 
 
 # 📝 Annotations
