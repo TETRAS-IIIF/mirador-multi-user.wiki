@@ -1,6 +1,7 @@
 # 📗 User manual
 
 [👤 Account, Login, and User Preferences](#-account-login-and-user-preferences)  
+[:gear: Admin page](#gear-admin-page)  
 [👥 User Groups](#-user-groups)  
 [🖼 Media](#-media)  
 [📜 Manifests](#-manifests)  
