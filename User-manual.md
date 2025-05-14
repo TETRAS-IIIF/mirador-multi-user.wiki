@@ -12,7 +12,7 @@
 
 To create an account, you need a valid email address. A confirmation mail is sent to validate your account before your first login.
 
-Once logged in you can edit your user preferences like illustrated in the following screenshot. The preference page includes the following:
+Once logged in you can edit your user preferences illustrated in the following screenshot. The preference page includes the following:
 
 * The token to use the API (see https://github.com/TETRAS-IIIF/mirador-multi-user/wiki/API-manual)
 * Your preferred language (defaults to your browser language, except if specified otherwise)
@@ -35,7 +35,7 @@ The following is accessible in the Group page:
 
 ![0386ded6eb4449fbd8fc35e0cb4ba958.png](./media/0386ded6eb4449fbd8fc35e0cb4ba958.png)
 
-When editing or creating a group, you are prompted with a modal containing:
+When editing or creating a group, you are prompted with a window containing:
 
 1. A General tab for basic informations (title, description, etc.)
 2. A Member tab to manage members of the group where you can:
@@ -50,18 +50,18 @@ When editing or creating a group, you are prompted with a modal containing:
 The Media library allows you to manage media that you added or that are shared with you. The following media types are supported:
 
 * Images, uploaded and stored on the platform   
-* Images, exposed on the internet and added as URL links
-* Videos, exposed on the internet (storing videos directly on the platform is not allowed) with either:
+* Images, on the internet and added as URL links
+* Videos, on the internet (storing videos directly on the platform is not allowed) with either:
     * A direct link to the video file
     * A Peertube link
     * A Youtube link (if setup by the platform admin)
-* Audio is not supported _per say_ but can be added in Peertube or Youtube and treated as video
+* Audio is not supported _as a first class citizen_ but can be added in Peertube or Youtube and treated as video
 * All other document types can be uploaded and are available in the OTHER tab.
 
 You can use your media library as follows:
 
 1. Access the Media list in the left menu
-2. Tabs to filter media types
+2. Tabs to filter media types (All, Video, Images)
 3. Filter by title and sort
 4. Edit an existing media
 5. Copy a media URL
@@ -70,13 +70,13 @@ You can use your media library as follows:
 
 ![caeaeb84c0a73c84fa2f73ee08b74b53.png](./media/caeaeb84c0a73c84fa2f73ee08b74b53.png)
 
-A media tray is available on the right in every page where you need it. It allows to quicly access your media library and to copy media URLs to use them in manifests or annotations:
+A media tray is available on the right in relevant pages. It allows a quick access to your media library and to copy media URLs to use them in manifests or annotations:
 
 ![8605a7a722efdba359d0d8deec7fa753.png](./media/8605a7a722efdba359d0d8deec7fa753.png)
 
 
 # 📜 Manifests
-In the IIIF standard, resources can be gathered in composite documents called _manifests_. A manivest is composed of one or several _canvases_. A typical usecase is to recompose a manuscript from the scans of its pages. The "pages" in a manifest are called canvases. It is also possible to compose video contents in manifests.
+In the IIIF standard, resources can be gathered in composite documents called _manifests_. A manifest is composed of one or several _canvases_. A typical use case is to reconstitute a manuscript from the scans of its pages. The "pages" in a manifest are called canvases. It is also possible to compose video contents in manifests.
 
 The Manifest library allows you to manage manifests that you added or that are shared with you. :
 
@@ -97,11 +97,11 @@ A Manifest tray is available on the right in every page where you need it. It al
 
 # 📁 Projects
 
-A Project allows users to present and anotate one or several manifests. Behind the scene, a Project is composed of:
+A Project allows users to present and annotate one or several manifests. Behind the scene, a Project is composed of:
 
 1. A Mirador workspace (a list of manifests and a set of arranged windows),
 2. A set of annotations on manifest canvases,
-3. A set of settings, like pedefined tags of note templates.
+3. A set of settings, like predefined tags or note templates.
 
 The Project library allows you to manage manifests that you added or that are shared with you. :
 
