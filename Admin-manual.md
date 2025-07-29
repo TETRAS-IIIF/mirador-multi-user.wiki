@@ -7,7 +7,7 @@
 [⚙️ Environment Configuration](#-environment-configuration)  
 [📂 Supporting Files](#-supporting-files)  
 [🚢 Deploy](#-deploy)  
-[✅ Check If Your Services Are Up](#-check-if-your-services-are-up)  
+[✅ Check If Your Services Are Up](#check-if-your-services-are-up)  
 [👑 Promote User to Admin](#-promote-user-to-admin)  
 [🔄 Impersonate User](#-impersonate-user)  
 [🗄 Access Database](#-access-database)  
@@ -146,6 +146,80 @@ Find the documentation to deploy in readme.md there : https://github.com/TETRAS-
 - Backend should respond with : "Hello world !"
 - Frontend should respond with home page
 - Caddy should respond with a `502 : bad gateway` ( this is intended to avoid people to navigate into caddy's files)
+
+### Post-deployment Checks
+
+_Steps to verify deployment success:_
+
+- [ ] Application is running  
+- [ ] Logs are clean  
+
+#### Functionality tested  
+##### Account 
+- [ ] Create account
+- [ ] Valid mail
+- [ ] Use Forgot password
+- [ ] Change password
+- [ ] Connect with new password
+- [ ] Go to settings
+- [ ] Change name
+- [ ] Change password
+- [ ] Change Mail
+
+##### Project
+- [ ] Create a project
+- [ ] Change name , created date, thumbnail and description of this project
+- [ ] Add a user to the project
+- [ ] Change right of the user
+- [ ] Remove user from project
+- [ ] Set Metadata
+- [ ] Duplicate Project
+- [ ] Delete Project
+- [ ] Filter projects
+- [ ] Generate a snapShot
+- [ ] share snapShot
+
+##### Manifest 
+- [ ] Create a manifest
+- [ ] Change name , created date, thumbnail and description of this manifest
+- [ ] Add a user to the manifest
+- [ ] Change right of the user
+- [ ] Remove user from manifest
+- [ ] Set Metadata
+- [ ] Delete manifest
+- [ ] Filter manifest
+- [ ] Upload manifest
+- [ ] Link manifest 
+
+##### Create Manifest
+
+- [ ] Add media video and images
+- [ ] set thumbnail
+- [ ] change name
+
+##### Advances edit mode 
+
+- Change some field in advanced edit
+
+##### Media
+- [ ] Upload media
+- [ ] Link media 
+- [ ] Change name , created date, thumbnail and description of this media
+- [ ] Add a user to the media
+- [ ] Change right of the user
+- [ ] Remove user from media
+- [ ] Set Metadata
+- [ ] Delete media
+- [ ] Filter media
+
+##### Group 
+
+- [ ] Create a group
+- [ ] Change name , created date, thumbnail and description of this group
+- [ ] Add a user to the group
+- [ ] Change right of the user
+- [ ] Remove user from group
+
 # 👑 Promote user to admin
 
 1 - Connect to mariadb container using 
