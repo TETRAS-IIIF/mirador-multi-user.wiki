@@ -156,7 +156,8 @@ _Steps to verify deployment success:_
 
 #### Functionality tested  
 ##### Account 
-- [ ] Create account
+- [ ] Create account with internal app flow
+- [ ] Create account with oidc provider
 - [ ] Valid mail
 - [ ] Use Forgot password
 - [ ] Change password
