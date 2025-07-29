@@ -141,7 +141,7 @@ This Docker stack is modular, efficient, and environment-aware. The use of multi
 
 # 🚢 Deploy
 Find the documentation to deploy in readme.md there : https://github.com/TETRAS-IIIF/mirador-multi-user?tab=readme-ov-file#mirador-multi-user
-## ✅ Check if your service are up : 
+## ✅ Check if your services are up : 
 
 - Backend should respond with : "Hello world !"
 - Frontend should respond with home page
