@@ -141,6 +141,24 @@ This Docker stack is modular, efficient, and environment-aware. The use of multi
 
 # 🚢 Deploy
 Find the documentation to deploy in readme.md there : https://github.com/TETRAS-IIIF/mirador-multi-user?tab=readme-ov-file#mirador-multi-user
+
+## Add OIDC provider : 
+
+Fill the .env required variables : 
+
+OIDC_ISSUER=
+OIDC_CLIENT_ID=
+OIDC_CLIENT_SECRET=
+OIDC_REDIRECT_URI=
+PASSPORT_SESSION_SECRET= 
+OPENID_CONNECTION=true
+
+## Add external app link 
+
+Fill this variable in .env : 
+
+EXTERNAL_DASHBOARD_URL=http://localhost:7000/dashboard
+
 ## ✅ Check if your services are up : 
 
 - Backend should respond with : "Hello world !"
