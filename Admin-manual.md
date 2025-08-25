@@ -8,7 +8,9 @@
 [📂 Supporting Files](#-supporting-files)  
 [🚢 Deploy](#-deploy)  
 [✅ Check If Your Services Are Up](#check-if-your-services-are-up)  
+
 [:busts_in_silhouette: Create user](#busts_in_silhouette-create-user)
+
 [👑 Promote User to Admin](#-promote-user-to-admin)  
 [🔄 Impersonate User](#-impersonate-user)  
 [🗄 Access Database](#-access-database)  
@@ -250,11 +252,11 @@ Then, as shown in the following screenshot:
 2. Click `CREATE USER`
 3. Fill in the informations and click `SUBMIT`
 
-<img width="2834" height="1563" alt="image" src="https://github.com/user-attachments/assets/b4779d65-730b-462b-b6b3-bfd8052ac192" />
+<img alt="image" src="https://github.com/user-attachments/assets/b4779d65-730b-462b-b6b3-bfd8052ac192" />
 
 The new user receive a welcome email with a link to confirm his email address and to accept GUC. The admin can "force" this like illustrated in the following screenshot. It is for instance useful if the created user does not receive the welcoming email.
 
-<img width="2834" height="935" alt="image" src="https://github.com/user-attachments/assets/09e23b3a-aefe-4b4f-8cbb-edca5a6bf7ab" />
+<img alt="image" src="https://github.com/user-attachments/assets/09e23b3a-aefe-4b4f-8cbb-edca5a6bf7ab" />
 
 
 # 👑 Promote user to admin
