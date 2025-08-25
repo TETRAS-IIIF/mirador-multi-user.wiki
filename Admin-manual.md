@@ -8,7 +8,7 @@
 [📂 Supporting Files](#-supporting-files)  
 [🚢 Deploy](#-deploy)  
 [✅ Check If Your Services Are Up](#check-if-your-services-are-up)  
-[:busts_in_silhouette: Create user](#-create-user)
+[:busts_in_silhouette: Create user](#busts_in_silhouette-create-user)
 [👑 Promote User to Admin](#-promote-user-to-admin)  
 [🔄 Impersonate User](#-impersonate-user)  
 [🗄 Access Database](#-access-database)  
