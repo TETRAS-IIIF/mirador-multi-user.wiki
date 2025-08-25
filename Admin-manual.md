@@ -8,6 +8,7 @@
 [📂 Supporting Files](#-supporting-files)  
 [🚢 Deploy](#-deploy)  
 [✅ Check If Your Services Are Up](#check-if-your-services-are-up)  
+[:busts_in_silhouette: Create user](#-create-user)
 [👑 Promote User to Admin](#-promote-user-to-admin)  
 [🔄 Impersonate User](#-impersonate-user)  
 [🗄 Access Database](#-access-database)  
@@ -239,6 +240,23 @@ _Steps to verify deployment success:_
 - [ ] Change right of the user
 - [ ] Remove user from group
 
+# :busts_in_silhouette: Create user
+
+First login using an account with administration privileges (see next section to [promote User to Admin](#-promote-user-to-admin)).
+
+Then, as shown in the following screenshot:
+
+1. Click in the left panel to access the admin area
+2. Click `CREATE USER`
+3. Fill in the informations and click `SUBMIT`
+
+<img width="2834" height="1563" alt="image" src="https://github.com/user-attachments/assets/b4779d65-730b-462b-b6b3-bfd8052ac192" />
+
+The new user receive a welcome email with a link to confirm his email address and to accept GUC. The admin can "force" this like illustrated in the following screenshot. It is for instance useful if the created user does not receive the welcoming email.
+
+<img width="2834" height="935" alt="image" src="https://github.com/user-attachments/assets/09e23b3a-aefe-4b4f-8cbb-edca5a6bf7ab" />
+
+
 # 👑 Promote user to admin
 
 1 - Connect to mariadb container using 
@@ -288,6 +306,232 @@ then you can configure any GUI like dbeaver to access it
 # 📜 Logs
 
 you'll find backend logs ( level depends on your .env config LOG_LEVEL) into `mirador-multi-user/backend/dist/src/utils/logs/app.log`
+
+
+## General scheme
+![schemaSTAGE-multiutilisateur-v3.drawio.png](media/schemaSTAGE-multiutilisateur-v3.drawio.png)
+
+## 🏗 The stack
+1. Database (MariaDB)
+Image: mariadb:latest
+Handles data persistence for the application.
+
+2. Frontend (Node.js 20 Alpine)
+Image: node:20-alpine
+A lightweight Node.js environment for serving the frontend application.
+
+3. Backend (Node.js 20 Alpine)# 
+Image: node:20-alpine
+Lightweight environment for running the backend logic.
+
+4. Caddy
+Image: caddy
+Serves as a lightweight web server to expose files and applications.
+
+Environment Configuration (.env)
+
+## ⚙️ Environment configuration
+
+A `.env` file is used to manage environment variables, including the COMPOSE_FILE variable, to define the stack configuration dynamically.
+
+### 📂 Supported COMPOSE_FILE files 
+* `port.yml` : Exposes container ports to the host system.
+
+``` 
+version: "3.8"
+services:
+
+  db:
+    ports:
+      - "${DB_EXPOSE_PORT}:3306"
+
+  backend:
+    ports:
+      - "${BACKEND_PORT}:3000"
+      - "9229:9229"
+
+  frontend:
+    ports:
+      - "${PORT}:4000"
+
+  caddy:
+    ports:
+      - "${CADDY_PORT}:80"
+```
+
+* `dev.yml` : Configures development volumes for live reloading and data persistence.
+```
+version: "3.8"
+services:
+
+    backend:
+      volumes:
+        - ./backend/.:/app
+        - ./backend/node_modules:/app/node_modules
+      command: npm run start:debug
+
+    frontend:
+      volumes:
+        - ./frontend/.:/app/
+        - ./frontend/node_modules:/app/node_modules
+```
+
+* `prod.yml` : Configures volumes for production, focusing on stability and performance.
+```
+version: "3.8"
+services:
+    frontend:
+      environment:
+        - ENV=PROD
+    backend:
+      volumes:
+        - ${HTTP_FOLDER}:/app/upload
+```
+
+* `traefik.yml` : Configures Traefik as a reverse proxy for the production environment (the services can be exposed via any other mean of choice).
+
+```
+services:
+  frontend:
+    networks:
+      - default
+      - traefik
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=traefik"
+      - "traefik.http.routers.${NAME}.rule=Host(`${HOST}`)"
+      - "traefik.http.routers.${NAME}.tls.certresolver=myresolver"
+      - "traefik.http.routers.${NAME}.entrypoints=web,websecure"
+      - "traefik.http.routers.${NAME}.middlewares=hardening@docker"
+
+  backend:
+    networks:
+      - default
+      - traefik
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=traefik"
+      - "traefik.http.routers.${BACKEND_NAME}.rule=Host(`${BACKEND_HOST}`)"
+      - "traefik.http.routers.${BACKEND_NAME}.tls.certresolver=myresolver"
+      - "traefik.http.routers.${BACKEND_NAME}.entrypoints=web,websecure"
+      - "traefik.http.routers.${BACKEND_NAME}.middlewares=hardening@docker"
+
+networks:
+  traefik:
+    external: true
+```
+
+This Docker stack is modular, efficient, and environment-aware. The use of multiple configuration files (port.yml, dev.yml, prod.yml, traefik.yml) allows for flexibility while the .env file ensures easy management of deployment settings. It facilitates a robust workflow for both local development and scalable production setups.
+
+# 🚢 Deploy
+Find the documentation to deploy in readme.md there : https://github.com/TETRAS-IIIF/mirador-multi-user?tab=readme-ov-file#mirador-multi-user
+
+## Add OIDC provider : 
+
+Fill the .env required variables : 
+
+OIDC_ISSUER=
+OIDC_CLIENT_ID=
+OIDC_CLIENT_SECRET=
+OIDC_REDIRECT_URI=
+PASSPORT_SESSION_SECRET= 
+OPENID_CONNECTION=true
+
+## Add external app link 
+
+Fill this variable in .env : 
+
+EXTERNAL_DASHBOARD_URL=http://localhost:7000/dashboard
+
+## ✅ Check if your services are up : 
+
+- Backend should respond with : "Hello world !"
+- Frontend should respond with home page
+- Caddy should respond with a `502 : bad gateway` ( this is intended to avoid people to navigate into caddy's files)
+
+### Post-deployment Checks
+
+_Steps to verify deployment success:_
+
+- [ ] Application is running  
+- [ ] Logs are clean  
+
+#### Functionality tested  
+##### Account 
+- [ ] Create account with internal app flow
+- [ ] Create account with oidc provider
+- [ ] Valid mail
+- [ ] Use Forgot password
+- [ ] Change password
+- [ ] Connect with new password
+- [ ] Go to settings
+- [ ] Change name
+- [ ] Change password
+- [ ] Change Mail
+
+##### Project
+- [ ] Create a project
+- [ ] Change name , created date, thumbnail and description of this project
+- [ ] Add a user to the project
+- [ ] Change right of the user
+- [ ] Remove user from project
+- [ ] Set Metadata
+- [ ] Duplicate Project
+- [ ] Delete Project
+- [ ] Filter projects
+- [ ] Generate a snapShot
+- [ ] share snapShot
+
+##### Manifest 
+- [ ] Create a manifest
+- [ ] Change name , created date, thumbnail and description of this manifest
+- [ ] Add a user to the manifest
+- [ ] Change right of the user
+- [ ] Remove user from manifest
+- [ ] Set Metadata
+- [ ] Delete manifest
+- [ ] Filter manifest
+- [ ] Upload manifest
+- [ ] Link manifest 
+
+##### Create Manifest
+
+- [ ] Add media video and images
+- [ ] set thumbnail
+- [ ] change name
+
+##### Advances edit mode 
+
+- Change some field in advanced edit
+
+##### Media
+- [ ] Upload media
+- [ ] Link media 
+- [ ] Change name , created date, thumbnail and description of this media
+- [ ] Add a user to the media
+- [ ] Change right of the user
+- [ ] Remove user from media
+- [ ] Set Metadata
+- [ ] Delete media
+- [ ] Filter media
+
+##### Group 
+
+- [ ] Create a group
+- [ ] Change name , created date, thumbnail and description of this group
+- [ ] Add a user to the group
+- [ ] Change right of the user
+- [ ] Remove user from group
+
+# :busts_in_silhouette: Create user
+
+First login using an account with administration privileges (see next section to [promote User to Admin](#-promote-user-to-admin)).
+
+Then, as shown in the following screenshot:
+
+1. Click in the left panel to access the admin area
+2. Click `CREATE USER`
+3. Fill in the informations and click `SUBMIT`
 
 you can configure logs level into .env file :
 ```
