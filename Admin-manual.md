@@ -252,7 +252,7 @@ Then, as shown in the following screenshot:
 
 <img alt="image" src="https://github.com/user-attachments/assets/b4779d65-730b-462b-b6b3-bfd8052ac192" />
 
-The new user receive a welcome email with a link to confirm his email address and to accept GUC. The admin can "force" this like illustrated in the following screenshot. It is for instance useful if the created user does not receive the welcoming email.
+The new user receives a welcoming email with a link to confirm his email address and to accept the GUC. The admin can "force" this like illustrated in the following screenshot. It is for instance useful if the created user does not receive the welcoming email.
 
 <img alt="image" src="https://github.com/user-attachments/assets/09e23b3a-aefe-4b4f-8cbb-edca5a6bf7ab" />
 
