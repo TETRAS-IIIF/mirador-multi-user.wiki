@@ -157,9 +157,13 @@ OPENID_CONNECTION=true
 ```
 ## Add external app link 
 
-Fill this variable in .env : 
+- Fill this variable in .env : 
 
 EXTERNAL_DASHBOARD_URL=http://localhost:7000/dashboard
+
+- Copy/paste `.env.external_app.sample` into `.env`
+- Fill new implemented variables 
+- comment the line of .env `COMPOSE_FILE=docker-compose.yml:prod.yml:port.yml` and uncomment `COMPOSE_FILE=docker-compose.yml:prod.yml:traefik.yml:external-app.yml`
 
 ## ✅ Check if your services are up : 
 
