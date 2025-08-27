@@ -146,6 +146,7 @@ Find the documentation to deploy in readme.md there : https://github.com/TETRAS-
 ## Add OIDC provider : 
 
 Fill the .env required variables : 
+
 ```
 OIDC_ISSUER=
 OIDC_CLIENT_ID=
