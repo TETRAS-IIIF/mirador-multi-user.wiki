@@ -149,6 +149,8 @@ You can share a project with registered users and create publicly available snap
 
 ![ceb4a80c1cf84f4af3d0acab5c853c8b.png](./media/ceb4a80c1cf84f4af3d0acab5c853c8b.png)
 
+:bangbang: beware that to share with users/groups you must start typing so the system displays matching users/groups.
+
 ## Configure a project for annotations (tags and note templates)
 
 It is possible to define tags that will be proposed to the user at annotation time, as well as note templates that user can chose from when adding a note to an annotation. A typical use case is to provide annotation guidelines.
