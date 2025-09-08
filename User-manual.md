@@ -60,7 +60,7 @@ When editing or creating a group, you are prompted with a window containing:
 
 1. A General tab for basic informations (title, description, etc.)
 2. A Member tab to manage members of the group where you can:
-3. Search and add users as members
+3. Search and add users as members (:bangbang: beware that you must start typing so the system displays matching users)
 4. Setup member rights regarding the group
 5. Save modifications
 
