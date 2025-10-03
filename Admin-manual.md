@@ -598,7 +598,8 @@ export const LandingFooter = () => {\
 };
 ```
 
-# Prometheus Grafana 
+# 📊 Prometheus / Grafana
+
 ## Set up
 1. Add an IP allowlist at the router level
 
