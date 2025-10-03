@@ -13,7 +13,7 @@
 [🔄 Impersonate User](#-impersonate-user)  
 [🗄 Access Database](#-access-database)  
 [📜 Logs](#-logs)  
-[ Prometheus / Grafana] (#-prometheus-grafana)
+[Prometheus / Grafana] (#-Prometheus Grafana)
 
 ---
 
@@ -597,7 +597,7 @@ export const LandingFooter = () => {\
 };
 ```
 
-# Prometheus-Grafana 
+# Prometheus Grafana 
 ## Set up
 1. Add an IP allowlist at the router level
 
