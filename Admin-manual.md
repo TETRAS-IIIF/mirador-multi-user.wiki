@@ -597,7 +597,7 @@ export const LandingFooter = () => {\
 };
 ```
 
-# Prometheus & Grafana 
+# Prometheus-Grafana 
 ## Set up
 1. Add an IP allowlist at the router level
 
@@ -643,7 +643,7 @@ docker run --rm httpd:2.4-alpine htpasswd -nbB grafana '<password>'
 ```
 
 Add BasicAuth middleware
-
+```
 services:
   prometheus:
     labels:
@@ -656,7 +656,16 @@ services:
 
       # Attach chain to router (replaces prom-ips alone)
       traefik.http.routers.prom.middlewares: prom-chain
+```
+3. Grafana configuration (datasource)
 
+URL: https://prometheus.example.com
+
+Basic auth: enabled
+
+User: grafana
+
+Password: <password>
 
 ## Testing
 
@@ -674,13 +683,3 @@ From a non-allowed IP (should be blocked)
 
 curl -i https://prometheus.example.com/metrics
 # Expect 403 (blocked by ipWhitelist)
-
-5) Grafana configuration (datasource)
-
-URL: https://prometheus.example.com
-
-Basic auth: enabled
-
-User: grafana
-
-Password: <password>
