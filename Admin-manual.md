@@ -13,7 +13,8 @@
 [🔄 Impersonate User](#-impersonate-user)  
 [🗄 Access Database](#-access-database)  
 [📜 Logs](#-logs)  
-[Prometheus / Grafana] (#-Prometheus Grafana)
+[📊 Prometheus / Grafana](#-prometheus--grafana)
+
 
 ---
 
