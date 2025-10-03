@@ -13,6 +13,7 @@
 [🔄 Impersonate User](#-impersonate-user)  
 [🗄 Access Database](#-access-database)  
 [📜 Logs](#-logs)  
+[ Prometheus / Grafana] (#-prometheus-grafana)
 
 ---
 
@@ -596,4 +597,90 @@ export const LandingFooter = () => {\
 };
 ```
 
+# Prometheus & Grafana 
+## Set up
+1. Add an IP allowlist at the router level
 
+What it does
+Only requests from the specified client IPs/subnets reach the service. Everything else is denied before auth logic.
+
+Compose labels (Docker provider)
+```
+services:
+  prometheus:
+    image: prom/prometheus:v2.55.0
+    labels:
+      traefik.enable: "true"
+      traefik.docker.network: traefik
+
+      # Router → match your public hostname
+      traefik.http.routers.prom.rule: Host(`prometheus.example.com`)
+      traefik.http.routers.prom.entrypoints: websecure
+      traefik.http.routers.prom.tls.certresolver: myresolver
+
+      # Service → internal container port
+      traefik.http.services.prom.loadbalancer.server.port: "9090"
+
+      # IP allowlist middleware (replace with your own ranges)
+      traefik.http.middlewares.prom-ips.ipwhitelist.sourcerange: "203.0.113.10/32,2001:db8::10/128"
+
+      # Attach allowlist to router (you can chain later with BasicAuth)
+      traefik.http.routers.prom.middlewares: prom-ips
+
+```
+
+
+2. Add Basic Authentication at the proxy
+
+What it does
+Requires a username/password (checked by Traefik using bcrypt hash) even if the client IP is allowed.
+
+Generate bcrypt credentials
+```
+# Replace <password> with a strong password
+docker run --rm httpd:2.4-alpine htpasswd -nbB grafana '<password>'
+# Output form: grafana:$2y$05$<bcrypt_hash>
+```
+
+Add BasicAuth middleware
+
+services:
+  prometheus:
+    labels:
+      # BasicAuth middleware (paste the output line)
+      traefik.http.middlewares.prom-basic.basicauth.users: "grafana:$2y$05$<bcrypt_hash>"
+      traefik.http.middlewares.prom-basic.basicauth.removeheader: "true"
+
+      # Chain IP allowlist + BasicAuth (order matters: IP then auth)
+      traefik.http.middlewares.prom-chain.chain.middlewares: prom-ips,prom-basic
+
+      # Attach chain to router (replaces prom-ips alone)
+      traefik.http.routers.prom.middlewares: prom-chain
+
+
+## Testing
+
+Without credentials (should fail with 401 or 403 depending on IP)
+
+curl -i https://prometheus.example.com/metrics
+
+
+With BasicAuth (should succeed if IP is allowed)
+
+curl -i -u grafana:<password> https://prometheus.example.com/metrics
+
+
+From a non-allowed IP (should be blocked)
+
+curl -i https://prometheus.example.com/metrics
+# Expect 403 (blocked by ipWhitelist)
+
+5) Grafana configuration (datasource)
+
+URL: https://prometheus.example.com
+
+Basic auth: enabled
+
+User: grafana
+
+Password: <password>
