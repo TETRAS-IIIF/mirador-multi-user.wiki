@@ -671,16 +671,17 @@ Password: <password>
 ## Testing
 
 Without credentials (should fail with 401 or 403 depending on IP)
-
+```
 curl -i https://prometheus.example.com/metrics
-
+```
 
 With BasicAuth (should succeed if IP is allowed)
-
+```
 curl -i -u grafana:<password> https://prometheus.example.com/metrics
-
+```
 
 From a non-allowed IP (should be blocked)
-
+```
 curl -i https://prometheus.example.com/metrics
 # Expect 403 (blocked by ipWhitelist)
+```
