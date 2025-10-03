@@ -601,7 +601,7 @@ export const LandingFooter = () => {\
 # 📊 Prometheus / Grafana
 
 ## Set up
-1. Add an IP allowlist at the router level
+### Add an IP allowlist at the router level
 
 What it does
 Only requests from the specified client IPs/subnets reach the service. Everything else is denied before auth logic.
@@ -631,8 +631,7 @@ services:
 
 ```
 
-
-2. Add Basic Authentication at the proxy
+### Add Basic Authentication at the proxy
 
 What it does
 Requires a username/password (checked by Traefik using bcrypt hash) even if the client IP is allowed.
@@ -659,7 +658,7 @@ services:
       # Attach chain to router (replaces prom-ips alone)
       traefik.http.routers.prom.middlewares: prom-chain
 ```
-3. Grafana configuration (datasource)
+### Grafana configuration (datasource)
 
 URL: https://prometheus.example.com
 
