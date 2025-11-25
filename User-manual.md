@@ -103,7 +103,7 @@ When you upload an HTML document in the media library, the platform automaticall
 
 Once your HTML document is uploaded, you will find it in your media tray and have the ability to parse and preview identified parts of the document, as well as copy direct links to those parts to use in annotations. This is illustrated in the following screenshot:
 
-<img width="1920" height="686" alt="image" src="https://github.com/user-attachments/assets/59d4bffe-bff1-462b-abf3-f2d7445578bc" />
+<img alt="image" src="https://github.com/user-attachments/assets/59d4bffe-bff1-462b-abf3-f2d7445578bc" />
 
 1. Open the side tray
 2. Select the media tray
