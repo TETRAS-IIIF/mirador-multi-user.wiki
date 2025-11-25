@@ -95,6 +95,28 @@ A media tray is available on the right in relevant pages. It allows a quick acce
 
 ![8605a7a722efdba359d0d8deec7fa753.png](./media/8605a7a722efdba359d0d8deec7fa753.png)
 
+## HTML files as documents in the media library
+
+You can upload HTML files as documents in the media library. They can be opened in a dedicated viewer and annotations can point to specific HTML tags in the document, as long as it has an id.
+
+When you upload an HTML document in the media library, the platform automatically adds unique ids to tags containing text and missing an id. The platform also checks for duplicate ids in the document and alerts the user if some are found.
+
+Once your HTML document is uploaded, you will find it in your media tray and have the ability to parse and preview identified parts of the document, as well as copy direct links to those parts to use in annotations. This is illustrated in the following screenshot:
+
+<img width="1920" height="686" alt="image" src="https://github.com/user-attachments/assets/59d4bffe-bff1-462b-abf3-f2d7445578bc" />
+
+1. Open the side tray
+2. Select the media tray
+3. Click the `OPEN PREVIEW` button available for HTML documents
+4. It open a previewer in a popover window
+5. You can preview parts of the document by hovering on the title and copy a direct link with the clipboard icon.
+
+
+ 
+
+
+
+
 
 # 📜 Manifests
 In the IIIF standard, resources can be gathered in composite documents called _manifests_. A manifest is composed of one or several _canvases_. A typical use case is to reconstitute a manuscript from the scans of its pages. The "pages" in a manifest are called canvases. It is also possible to compose video contents in manifests.
