@@ -111,11 +111,9 @@ Once your HTML document is uploaded, you will find it in your media tray and hav
 4. It open a previewer in a popover window
 5. You can preview parts of the document by hovering on the title and copy a direct link with the clipboard icon.
 
+When you use the link to a specific part of the document, it opens a viewer with only the targeted part unfold and highlighted:
 
- 
-
-
-
+<img width="1920" height="707" alt="image" src="https://github.com/user-attachments/assets/8ef1646e-01c8-4ac6-9469-0f41a04bdbd4" />
 
 
 # 📜 Manifests
