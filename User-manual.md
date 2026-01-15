@@ -113,7 +113,7 @@ You can edit and validate the file inside the platform. For instance, you can hi
 1. You can validate the file in the external W3C HTML validator,
 1. Don't forget to save before closing :-)
 
-<img width="1936" alt="image" src="https://github.com/user-attachments/assets/5213783d-5099-4628-8f5c-4ea8879bbe3e" />
+<img alt="image" src="https://github.com/user-attachments/assets/5213783d-5099-4628-8f5c-4ea8879bbe3e" />
 
 
 ### Annotate a project with sections of HTML files
@@ -130,7 +130,8 @@ Once your HTML document is uploaded, you will find it in your media tray and hav
 
 When you use the link to a specific part of the document, it opens a viewer with only the targeted part unfold and highlighted:
 
-<img alt="image" src="https://github.com/user-attachments/assets/8ef1646e-01c8-4ac6-9469-0f41a04bdbd4" />
+<img alt="image" src="https://github.com/user-attachments/assets/a234877a-b646-4177-ac91-61483436f29d" />
+
 
 
 # 📜 Manifests
