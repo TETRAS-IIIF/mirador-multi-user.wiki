@@ -97,9 +97,26 @@ A media tray is available on the right in relevant pages. It allows a quick acce
 
 ## HTML files as documents in the media library
 
+### Upload and edit HTML files
+
 You can upload HTML files as documents in the media library. They can be opened in a dedicated viewer and annotations can point to specific HTML tags in the document, as long as it has an id.
 
 When you upload an HTML document in the media library, the platform automatically adds unique ids to tags containing text and missing an id. The platform also checks for duplicate ids in the document and alerts the user if some are found.
+
+You can edit and validate the file inside the platform. For instance, you can highlight part of the file with different color. To do so, from your media library:
+
+1. Clic on the edit button,
+1. Select the ADVANCED EDIT tab,
+1. Edit your file or select some text,
+1. Highlight the selected text with a chosen color (note: the highlight toolbox appear only if the selected text does not contain any HTML tag, otherwise it could create badly nested tags),
+1. The highlight tool is also available in the top ribbon,
+1. You can validate the file in the external W3C HTML validator,
+1. Don't forget to save before closing :-)
+
+<img width="1936" height="1058" alt="image" src="https://github.com/user-attachments/assets/5213783d-5099-4628-8f5c-4ea8879bbe3e" />
+
+
+### Annotate a project with sections of HTML files
 
 Once your HTML document is uploaded, you will find it in your media tray and have the ability to parse and preview identified parts of the document, as well as copy direct links to those parts to use in annotations. This is illustrated in the following screenshot:
 
