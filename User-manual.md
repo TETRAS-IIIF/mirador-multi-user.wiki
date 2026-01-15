@@ -113,7 +113,7 @@ You can edit and validate the file inside the platform. For instance, you can hi
 1. You can validate the file in the external W3C HTML validator,
 1. Don't forget to save before closing :-)
 
-<img width="1936" height="1058" alt="image" src="https://github.com/user-attachments/assets/5213783d-5099-4628-8f5c-4ea8879bbe3e" />
+<img width="1936" alt="image" src="https://github.com/user-attachments/assets/5213783d-5099-4628-8f5c-4ea8879bbe3e" />
 
 
 ### Annotate a project with sections of HTML files
